@@ -98,20 +98,6 @@ External baselines use the weights or outputs released by their authors. They we
 
 The hashes of the PIAFusion and FreeFusion files used in the DroneVehicle run are also recorded in `dv_test/weight_sha256.json`. `U2Fusion` was evaluated for image fusion only; its reference implementation requires a separate TensorFlow 1 environment.
 
-### Manuscript names and archived record labels
-
-The manuscript renamed two controls after the archived records were written. Archived CSV columns, run names and weight hashes are unchanged; map them as follows.
-
-| Manuscript name | Archived label / run name |
-|---|---|
-| Normalized sum (normalized addition) | `Convex sum`; run prefix `sumnorm_clean_s*`; script `scripts/fuse_convex_sum.py` |
-| 2nd--98th percentiles | `Two-end clip`; run prefix `p98both*` |
-| Upper 98th-percentile clipping | `Top-only knee`; run prefix `p98` |
-| Fixed two-threshold | `Fixed two-threshold`; M3FD run prefix `abl2x2_UF_w8_s*`; DroneVehicle `UF` |
-| LCPA w/o SGM | `LCPA w/o spatial modulation`; run prefix `abl_nogain_sb_s*` |
-| LCPA (unit gains, learned thresholds) | `UL`; checkpoint `abl_2x2_UL.pth` |
-| LCPA (learned gains, fixed thresholds) | `LF`; checkpoint `abl_2x2_LF.pth` |
-
 ## Key commands
 
 ```bash
@@ -121,33 +107,3 @@ bash scripts/run_all.sh fuse   # run a single stage
 ```
 
 Optional modeling flags in `scripts/rgcpf.py` are disabled by default: `--local_thresh` (spatial threshold maps), `--w_opp`/`--opp_floor` (opposite-polarity edge penalty), and `--hf_mode mag|learn` (high-frequency selection). The `--spatial_mean` flag replaces the predicted gain and bias maps of a retained checkpoint with their per-image spatial means without retraining; it is used for the paired spatial-variation control. The paired frozen-threshold comparison is run from `next_round/frozen_pair/experiment.py`.
-
-## Metrics files
-
-- `eval_clean_seed{0,1,2}.log`: M3FD LCPA three-seed fusion metrics.
-- `eval_m3fd_LCPA.log`, `eval_m3fd_LCPA_nonorm.log`: M3FD seed-1234 metrics with and without the evaluator's per-image intensity stretch.
-- `eval_m3fd_noscd.log`, `eval_m3fd_scdonly.log`, `eval_m3fd_nogain.log`: M3FD loss and no-gain ablations.
-- `eval_whu_LCPA_clean.log`, `eval_zeroshot_whu.log`, `eval_pots_LCPA.log`, `eval_zeroshot_pots.log`, `eval_dv_lcpa_clean.log`, `eval_fixed_dv.log`: WHU/Potsdam and DroneVehicle validation fusion-quality rows.
-- `eval_2x2_{UL,LF,UF}.log`: 2x2 ablation.
-- `sweep_m3fd.json`, `sweep_pots.json`: convex-blend sweeps.
-- `boot_*.log`, `decomp_*.log`: grouped bootstrap results.
-- `clip_stats.log`, `clip_counts.csv`: clipped pixel fractions and active-bound counts.
-- `win_counts_*.log`: per-scene/per-tile SCD win/loss counts against fixed clipping.
-- `detection_eval_{last,best}.jsonl`, `detection_per_seed.csv`, `detector_settings.csv`, `detection_stats_{last,best}.{json,txt}`: M3FD detection records, run settings and summary statistics.
-- `Table_A1_audit.csv`: row-by-row audit of the 16 M3FD rows of Appendix Table A1 (all OK).
-- `abl_nogain_detection.json`: per-seed and mean detection scores for the inference-only no-spatial-modulation variant.
-- `lcpa_clean_sb_w2_s0.log`: detector training log for the retrained M3FD two-worker sensitivity run.
-- `lcpa_clean_sb_w2_{last,best}.{json,log}`, `w2_seed0_{last,best}.json`: two-worker M3FD LCPA detection sensitivity results.
-- `detection_sensitivity_workers2.{csv,jsonl}` and `detection_RUN_logs.txt`: M3FD two-worker sensitivity records and M3FD training RESULT summaries.
-- `spatial_orig.csv`, `spatial_mean.csv`, `spatial_mean_paired.json`: per-image metrics and paired differences for the frozen spatial-mean gain/bias control. The spatial-mean variant averages the final gain maps and bias map of each image (after the bounded nonlinearities) before addition.
-- `train_sb_*.log`, `checkpoint_manifest.json`: fusion training logs and SHA-256 manifest for the retrained single-branch models; `retrain_provenance_20261220.json` (archive root) summarizes which checkpoints and metrics were replaced.
-- `precision/m3fd_*.csv`: unrounded per-image metrics used to resolve rounding ties in the manuscript tables.
-- `table8_ablation_unrounded.{csv,json}`: per-image SCD and VIF and unrounded means for the LF, UL and UF configurations in Table 8; LF SCD 1.96204492, LF VIF 0.57483486, UL SCD 1.95860987, UL VIF 0.57494419, UF SCD 1.96158063 and UF VIF 0.57896106.
-- `bench_normalized_forward.json`: five interleaved runs of 50 warm-up and 200 timed iterations for normalized luminance output (LCPA median 0.72 ms; fixed clipping median 0.15 ms).
-- `scripts/adapters/fuse_{piafusion,freefusion,cddfuse,ydtr}.py` and `scripts/merge_detection_eval.py`: external-baseline fusion adapters used for end-to-end timing and a deduplicating detection-record merger.
-
-`test_metric/Evaluator.py` and `fmi.py` are bundled so `scripts/eval_six_metrics.py` can be imported with the archive root on `sys.path`.
-
-`dv_test/README.md` and `legacy_dv_validation/README.md` document the corrected DroneVehicle test protocol and the archived old validation-only records, respectively.
-
-The exploratory SGM diagnostic is documented in `sgm_diagnostic/REPORT.md`, with definitions and evidence scope in `sgm_diagnostic/README.md` (see the limitations/appendix discussion in the manuscript). That directory is an aggregate-only summary attachment: per-box records and statistics scripts are not included.
