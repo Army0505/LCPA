@@ -115,73 +115,12 @@ The manuscript renamed two controls after the archived records were written. Arc
 ## Key commands
 
 ```bash
-# Fusion-head training
-python scripts/rgcpf.py --mode train --out /tmp/lcpa_clean --seed 1234 --epochs 20 --batch 8 --crop 384 --exclude 00000,00016
-python scripts/rgcpf.py --mode train --out /tmp/lcpa_whu_clean --epochs 20 --batch 8 --crop 320 --ir_dir /tmp/whu_crop_clean/ir --vis_dir /tmp/whu_crop_clean/vis
-python scripts/rgcpf.py --mode train --out /tmp/lcpa_potsdam --epochs 20 --batch 8 --crop 320 --ir_dir /tmp/potsdam_crop/train/ir --vis_dir /tmp/potsdam_crop/train/vis
-bash scripts/run_2x2_ablation.sh
-
-# Fusion and evaluation
-python scripts/rgcpf.py --mode fuse --ckpt /tmp/lcpa_clean/rgcpf.pth --split test --out /tmp/det/fused/test/lcpa_clean
-python scripts/eval_six_metrics.py --fused /tmp/det/fused/test/lcpa_clean --dataset dataset/test/M3FD --normalize
-
-# Grouped internal validation
-python scripts/rgcpf.py --mode train --stems_file splits/m3fd_grouped_train.txt --out runs/global
-python scripts/rgcpf.py --mode fuse --split train --ckpt next_round/ckpts/global.pth --stems_file splits/m3fd_grouped_val.txt --out runs/fused
-python scripts/eval_grouped.py --fused runs/fused --csv runs/global_metrics.csv
-
-# Additive controls (convex sum, upper-98th-percentile clipping, fixed thresholds)
-python scripts/fuse_convex_sum.py --ir_dir dataset/test/M3FD/ir --vis_dir dataset/test/M3FD/rgb --out /tmp/det/fused/test/sumnorm_clean
-python scripts/fuse_sum_variants.py --rule p98 --split test --out /tmp/det/fused/test/p98
-python scripts/select_fixed_thresholds.py --n 120 --seed 0 --exclude 00000,00016
-python scripts/eval_six_metrics.py --fused /tmp/det/fused/test/sumnorm_clean --dataset dataset/test/M3FD --normalize
-
-# Convex-blend sweep and grouped bootstrap
-python scripts/motivation_sweep.py --dataset dataset/test/M3FD --out results/lcpa_repro/metrics/sweep_m3fd.json
-python scripts/grouped_bootstrap.py --dataset dataset/test/whu --fused /tmp/det/fused/test/lcpa_whu_clean --fused2 rs_downstream/fused/WHU/test/FreeFusion --group scene --n-boot 5000
-
-# Latency (unified protocol for Table 11; write new records to a separate working directory
-# so the archived metrics/bench_unified_*.json files are not overwritten)
-for m in lcpa fixed pia ff cdd ydtr up pcd; do
-  python scripts/bench_unified.py --method "$m" --out "/tmp/bench_unified_out/bench_unified_${m}.json"
-done
-
-# Legacy timing only. Excluded from Table 11.
-python scripts/bench_lcpa.py --ckpt ckpts/lcpa_clean.pth
-python scripts/bench_normalized_forward.py --out metrics/bench_normalized_forward.json
-python scripts/bench_baselines.py --method pia   # also ff, cdd, ydtr
-bash scripts/bench_adapters.sh
-python scripts/bench_up_pcd_fwd.py   # UP-Fusion / PCDFusion forward
-python scripts/bench_up_pcd_e2e.py   # UP-Fusion / PCDFusion end-to-end
-python scripts/bench_fixed.py        # fixed two-threshold operator (forward and end-to-end)
-
-# Paired spatial-mean control (frozen checkpoint and thresholds)
-python scripts/rgcpf.py --mode fuse --ckpt ckpts/lcpa_clean.pth --split test --out /tmp/det/fused/test/lcpa_spatial_orig
-python scripts/rgcpf.py --mode fuse --ckpt ckpts/lcpa_clean.pth --split test --spatial_mean --out /tmp/det/fused/test/lcpa_spatial_mean
-python scripts/eval_pair_full.py --fused /tmp/det/fused/test/lcpa_spatial_orig --dataset dataset/test/M3FD --csv metrics/spatial_orig.csv
-python scripts/eval_pair_full.py --fused /tmp/det/fused/test/lcpa_spatial_mean --dataset dataset/test/M3FD --csv metrics/spatial_mean.csv
-python scripts/analyze_paired_diff.py --base metrics/spatial_orig.csv --variant metrics/spatial_mean.csv --out metrics/spatial_mean_paired.json
+# All commands are collected in scripts/run_all.sh (stages: train fuse grouped controls bootstrap latency paired all)
+bash scripts/run_all.sh all
+bash scripts/run_all.sh fuse   # run a single stage
 ```
 
-### Fixed-threshold selection protocol
-
-`scripts/select_fixed_thresholds.py` draws 120 pairs without replacement from the clean M3FD training split (duplicates `00000` and `00016` excluded, `--seed 0`), sweeps the lower bound from 0.25 to 0.55 in steps of 0.05 and the upper bound from 1.00 to 1.60 in steps of 0.10 (49 combinations), and selects the pair maximizing mean 8-bit SCD. This rule is designed on training data only; the 842 test pairs are never used for selection. SCD is an explicit object of study, so independent fidelity metrics and downstream detection are reported alongside it.
-
-`scripts/fuse_sum_variants.py --rule p98` hard-clips the normalized sum between the image minimum and its 98th percentile before per-image min-max normalization; this is the "Upper 98th-percentile clipping" control in the manuscript.
-
-### Runtime benchmarks
-
-All methods in Table 11 of the manuscript were timed with one protocol (`scripts/bench_unified.py`, one invocation per method with `--method lcpa|fixed|pia|ff|cdd|ydtr|up|pcd`): one RTX A6000, FP32, batch size 1, 1024 x 768 input pair, five runs each comprising 50 warm-up and 200 timed iterations. Forward times use CUDA events on synthetic GPU inputs and cover the fused output of each network (normalized luminance for LCPA and fixed two-threshold, the fused image otherwise). End-to-end times read one fixed 1024 x 768 M3FD test pair (stem 00008) from disk, preprocess, fuse, reconstruct the output image and write a PNG per iteration, with `torch.cuda.synchronize()` inside every timed iteration. The medians are 0.714 ms forward for LCPA and 0.140 ms for fixed two-threshold; end-to-end medians are 80.0 ms and 87.3 ms. Per-run means, ranges and protocol notes are in `Supplementary_timing.md`; raw records are in `metrics/bench_unified_<method>.json`. The end-to-end measurements include host processing, transfers, synchronization and PNG encoding. We did not time these components separately. The same M3FD pair was reused throughout, and each method retained its native output format. The ranges of the five run means overlap for LCPA and fixed clipping. UP-Fusion reused a precomputed text embedding in both timing loops. Older single-purpose scripts (`bench_normalized_forward.py`, `bench_lcpa.py`, `bench_fixed.py`, `bench_baselines.py`, `bench_up_pcd_fwd.py`, `bench_up_pcd_e2e.py`, `bench_adapters.sh`; archived outputs `metrics/bench_normalized_forward.json`, `metrics/bench_up_pcd_fwd.json`, `metrics/bench_up_pcd_e2e.json`, `metrics/bench_fixed_e2e.json`) used different warm-up schedules and are retained for provenance only; the manuscript table uses the unified records.
-
 Optional modeling flags in `scripts/rgcpf.py` are disabled by default: `--local_thresh` (spatial threshold maps), `--w_opp`/`--opp_floor` (opposite-polarity edge penalty), and `--hf_mode mag|learn` (high-frequency selection). The `--spatial_mean` flag replaces the predicted gain and bias maps of a retained checkpoint with their per-image spatial means without retraining; it is used for the paired spatial-variation control. The paired frozen-threshold comparison is run from `next_round/frozen_pair/experiment.py`.
-
-## Detection
-
-On M3FD, each detector is initialized from `yolov5su.pt` (Ultralytics 8.4.60) and fine-tuned for 50 epochs on the fused training images. Fixed-epoch epoch-50 `last.pt` is the primary protocol; validation-selected `best.pt` is reported in Appendix Table A1. M3FD scores and statistics are in `metrics/detection_per_seed.csv`, `metrics/detection_eval_{last,best}.jsonl` and `metrics/detection_stats_{last,best}.{json,txt}`; run settings are in `metrics/detector_settings.csv`. `metrics/Table_A1_audit.csv` audits all 16 M3FD rows and all entries agree. On 20 December 2026 the single-branch fusion models were retrained and the affected M3FD detector runs were regenerated (`lcpa_clean_sb_s0`-`s2`, `abl_scdonly_clean_sb_s0`-`s2`, `abl_nogain_sb_s0`-`s2`, and the two-worker sensitivity run `lcpa_clean_sb_w2_s0`); the records in `metrics/` are M3FD-only after archiving the old DroneVehicle validation records.
-
-`det/eval_suite.py` re-evaluates the archived M3FD detector runs for Appendix Table A1. Its default job list contains only M3FD runs; DroneVehicle test results are produced only by `dv_test/run_dv.py`, and the legacy DroneVehicle validation-only records in `legacy_dv_validation/` must not be merged into its outputs. The script requires the local detector run directories (each with `args.yaml` and `weights/`) and the YOLOv5su weights, which are not included in this archive; it cannot be rerun from the archive alone.
-
-For DroneVehicle, the manuscript uses the corrected horizontal-box protocol documented in `dv_test/README.md`: 4,000 training pairs (73,066 boxes), 1,469 validation pairs (24,490 boxes) for checkpoint selection, and 8,980 official test pairs (159,612 boxes) evaluated once with 27 frozen detector checkpoints (9 inputs × 3 seeds). `dv_test/` contains the label-conversion scripts, split lists, trainer/tester entry point, environment notes, frozen weight hashes, per-run test JSONs, summary/contrast/class tables and an offline summary entry point (`dv_test/offline_summary.py`) that re-aggregates a temporary copy of the archived JSONs without modifying them. The earlier DroneVehicle validation-only detector records used a polygon-only label conversion and are archived separately under `legacy_dv_validation/`; they are superseded and must not be mixed with the corrected test results. DroneVehicle fusion-quality metrics in `metrics/eval_dv_lcpa_clean.log` and `metrics/eval_fixed_dv.log` still refer to the 1,469-pair validation split and remain valid for the quality tables.
 
 ## Metrics files
 
