@@ -1,0 +1,31 @@
+{
+  "seed": 1234,
+  "batch": 8,
+  "crop": 384,
+  "epochs": 5,
+  "steps": 335,
+  "lr": 0.0002,
+  "w_opp": {
+    "control": 0.0,
+    "edge": 0.05
+  },
+  "opp_floor": 0.6,
+  "bounds": [
+    0.3007888197898865,
+    2.0126514434814453
+  ],
+  "mode": "full",
+  "torch": "2.6.0+cu124",
+  "gpu": "NVIDIA RTX A6000",
+  "hashes": {
+    "experiment.py": "0878dd6cdcfd6faa77fab2901ddca7c086da6292718c0c797a95b9299be54bf0",
+    "global.pth": "c86eeb3a8de048d1a58c549553b92eac2c26ef8b295c22e7ecd010263be5fbfa",
+    "train.txt": "330265ca2a08aee0eb131f6ea6524d9ba39fc8b54c7b6aabdf537ea4b2a279fa",
+    "val.txt": "bbafa8d71767ccc731fb3714c3803e12713d5be0a9c44f089758fe4771f80d76",
+    "groups.txt": "d90a4fd34d6887c4b0556b410a7d1bd883373d0a61b89e2dc2b4254b760746ff",
+    "cph.py": "3bb084821cb1d6dce2b0cd9de3e42ef79d99eeb970a7fc777466330e72911907",
+    "edge_loss.py": "7920e617a13558442cf322dcf1184591655df6795bd7ac262435c435f6919ef5",
+    "fmi.py": "a9c5b2d5116edbbf1bb99f3fa5f446beb74a9546f36f6dc77c43c31a738f6e9a",
+    "rgcpf.py": "b52fd085c77aaefc31eb22f8dedea9a86d3c3c51b6cfff632becdcf5af6978f0"
+  }
+}

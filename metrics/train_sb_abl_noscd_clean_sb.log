@@ -1,0 +1,181 @@
+LCPA stems=3358 steps/epoch=419
+  ep0 50/419 loss=0.0655 scd=0.1399 ssim=0.2772 grad=0.0157 std=0.00301 lo=0.181 hi=1.881
+  ep0 100/419 loss=0.0637 scd=0.1789 ssim=0.2422 grad=0.0121 std=0.00579 lo=0.181 hi=1.876
+  ep0 150/419 loss=0.0651 scd=0.1405 ssim=0.2662 grad=0.0165 std=0.00547 lo=0.179 hi=1.872
+  ep0 200/419 loss=0.0624 scd=0.1043 ssim=0.2903 grad=0.0143 std=0.00644 lo=0.179 hi=1.870
+  ep0 250/419 loss=0.0626 scd=0.0887 ssim=0.2691 grad=0.0109 std=0.00483 lo=0.179 hi=1.867
+  ep0 300/419 loss=0.0646 scd=0.1054 ssim=0.3229 grad=0.0144 std=0.00640 lo=0.179 hi=1.868
+  ep0 350/419 loss=0.0646 scd=0.3772 ssim=0.3120 grad=0.0149 std=0.00476 lo=0.180 hi=1.866
+  ep0 400/419 loss=0.0653 scd=0.1439 ssim=0.3136 grad=0.0172 std=0.00503 lo=0.181 hi=1.863
+epoch 0 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep1 50/419 loss=0.0628 scd=0.1496 ssim=0.2154 grad=0.0102 std=0.00382 lo=0.181 hi=1.863
+  ep1 100/419 loss=0.0638 scd=0.1516 ssim=0.2669 grad=0.0157 std=0.00619 lo=0.181 hi=1.865
+  ep1 150/419 loss=0.0633 scd=0.1378 ssim=0.2581 grad=0.0136 std=0.00526 lo=0.181 hi=1.867
+  ep1 200/419 loss=0.0635 scd=0.0905 ssim=0.2886 grad=0.0124 std=0.00637 lo=0.182 hi=1.865
+  ep1 250/419 loss=0.0644 scd=0.1517 ssim=0.2898 grad=0.0170 std=0.00684 lo=0.184 hi=1.868
+  ep1 300/419 loss=0.0641 scd=0.1438 ssim=0.2879 grad=0.0147 std=0.00287 lo=0.186 hi=1.863
+  ep1 350/419 loss=0.0627 scd=0.1790 ssim=0.3285 grad=0.0151 std=0.00434 lo=0.187 hi=1.866
+  ep1 400/419 loss=0.0632 scd=0.1719 ssim=0.2769 grad=0.0185 std=0.00380 lo=0.189 hi=1.863
+epoch 1 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep2 50/419 loss=0.0617 scd=0.1073 ssim=0.2625 grad=0.0091 std=0.00365 lo=0.190 hi=1.861
+  ep2 100/419 loss=0.0642 scd=0.1569 ssim=0.3212 grad=0.0145 std=0.00524 lo=0.188 hi=1.861
+  ep2 150/419 loss=0.0633 scd=0.1913 ssim=0.2937 grad=0.0125 std=0.00569 lo=0.189 hi=1.857
+  ep2 200/419 loss=0.0631 scd=0.1534 ssim=0.2890 grad=0.0103 std=0.00728 lo=0.188 hi=1.859
+  ep2 250/419 loss=0.0620 scd=0.1230 ssim=0.2589 grad=0.0117 std=0.00352 lo=0.188 hi=1.860
+  ep2 300/419 loss=0.0639 scd=0.1152 ssim=0.2770 grad=0.0117 std=0.00520 lo=0.189 hi=1.858
+  ep2 350/419 loss=0.0618 scd=0.1422 ssim=0.3354 grad=0.0226 std=0.00335 lo=0.190 hi=1.861
+  ep2 400/419 loss=0.0630 scd=0.0638 ssim=0.2614 grad=0.0084 std=0.00672 lo=0.190 hi=1.861
+epoch 2 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep3 50/419 loss=0.0634 scd=0.1468 ssim=0.3198 grad=0.0166 std=0.00426 lo=0.190 hi=1.855
+  ep3 100/419 loss=0.0634 scd=0.1882 ssim=0.3265 grad=0.0187 std=0.00523 lo=0.192 hi=1.848
+  ep3 150/419 loss=0.0626 scd=0.1904 ssim=0.2697 grad=0.0155 std=0.00559 lo=0.192 hi=1.843
+  ep3 200/419 loss=0.0612 scd=0.1751 ssim=0.2872 grad=0.0153 std=0.00731 lo=0.193 hi=1.838
+  ep3 250/419 loss=0.0610 scd=0.1633 ssim=0.1942 grad=0.0107 std=0.00614 lo=0.195 hi=1.827
+  ep3 300/419 loss=0.0609 scd=0.2410 ssim=0.2363 grad=0.0169 std=0.00441 lo=0.195 hi=1.821
+  ep3 350/419 loss=0.0617 scd=0.1678 ssim=0.2996 grad=0.0177 std=0.00564 lo=0.196 hi=1.810
+  ep3 400/419 loss=0.0621 scd=0.1678 ssim=0.2857 grad=0.0144 std=0.00643 lo=0.197 hi=1.800
+epoch 3 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep4 50/419 loss=0.0615 scd=0.2583 ssim=0.2411 grad=0.0128 std=0.00416 lo=0.199 hi=1.785
+  ep4 100/419 loss=0.0620 scd=0.2731 ssim=0.2754 grad=0.0136 std=0.00152 lo=0.199 hi=1.778
+  ep4 150/419 loss=0.0616 scd=0.1812 ssim=0.2614 grad=0.0160 std=0.00581 lo=0.201 hi=1.766
+  ep4 200/419 loss=0.0606 scd=0.1554 ssim=0.3211 grad=0.0197 std=0.00308 lo=0.202 hi=1.752
+  ep4 250/419 loss=0.0597 scd=0.2099 ssim=0.3418 grad=0.0212 std=0.00204 lo=0.204 hi=1.741
+  ep4 300/419 loss=0.0613 scd=0.1314 ssim=0.2441 grad=0.0153 std=0.00537 lo=0.205 hi=1.733
+  ep4 350/419 loss=0.0622 scd=0.3674 ssim=0.2716 grad=0.0159 std=0.00581 lo=0.206 hi=1.721
+  ep4 400/419 loss=0.0623 scd=0.2498 ssim=0.2493 grad=0.0105 std=0.00962 lo=0.207 hi=1.716
+epoch 4 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep5 50/419 loss=0.0621 scd=0.2599 ssim=0.2728 grad=0.0116 std=0.00413 lo=0.208 hi=1.704
+  ep5 100/419 loss=0.0623 scd=0.1873 ssim=0.2681 grad=0.0158 std=0.00466 lo=0.208 hi=1.698
+  ep5 150/419 loss=0.0602 scd=0.4075 ssim=0.2649 grad=0.0181 std=0.00449 lo=0.209 hi=1.688
+  ep5 200/419 loss=0.0619 scd=0.2940 ssim=0.2816 grad=0.0175 std=0.00173 lo=0.208 hi=1.686
+  ep5 250/419 loss=0.0619 scd=0.2877 ssim=0.3026 grad=0.0101 std=0.00433 lo=0.208 hi=1.680
+  ep5 300/419 loss=0.0610 scd=0.1693 ssim=0.3081 grad=0.0127 std=0.00630 lo=0.208 hi=1.676
+  ep5 350/419 loss=0.0615 scd=0.2110 ssim=0.3264 grad=0.0181 std=0.00234 lo=0.209 hi=1.671
+  ep5 400/419 loss=0.0600 scd=0.2158 ssim=0.3010 grad=0.0150 std=0.00187 lo=0.208 hi=1.666
+epoch 5 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep6 50/419 loss=0.0625 scd=0.2330 ssim=0.3047 grad=0.0170 std=0.00475 lo=0.208 hi=1.665
+  ep6 100/419 loss=0.0616 scd=0.2556 ssim=0.2744 grad=0.0169 std=0.00425 lo=0.208 hi=1.659
+  ep6 150/419 loss=0.0621 scd=0.2084 ssim=0.2871 grad=0.0153 std=0.00426 lo=0.209 hi=1.654
+  ep6 200/419 loss=0.0618 scd=0.2767 ssim=0.3260 grad=0.0155 std=0.00292 lo=0.208 hi=1.647
+  ep6 250/419 loss=0.0611 scd=0.2536 ssim=0.2304 grad=0.0135 std=0.00700 lo=0.209 hi=1.641
+  ep6 300/419 loss=0.0615 scd=0.2363 ssim=0.3106 grad=0.0169 std=0.00390 lo=0.208 hi=1.637
+  ep6 350/419 loss=0.0602 scd=0.1747 ssim=0.3208 grad=0.0130 std=0.00245 lo=0.209 hi=1.632
+  ep6 400/419 loss=0.0599 scd=0.2179 ssim=0.2305 grad=0.0109 std=0.00561 lo=0.208 hi=1.628
+epoch 6 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep7 50/419 loss=0.0608 scd=0.2441 ssim=0.2256 grad=0.0108 std=0.00555 lo=0.208 hi=1.625
+  ep7 100/419 loss=0.0614 scd=0.2116 ssim=0.2870 grad=0.0167 std=0.00328 lo=0.208 hi=1.624
+  ep7 150/419 loss=0.0597 scd=0.2716 ssim=0.2853 grad=0.0132 std=0.00437 lo=0.208 hi=1.620
+  ep7 200/419 loss=0.0597 scd=0.1628 ssim=0.2463 grad=0.0114 std=0.00689 lo=0.207 hi=1.616
+  ep7 250/419 loss=0.0614 scd=0.3309 ssim=0.2472 grad=0.0117 std=0.00536 lo=0.208 hi=1.613
+  ep7 300/419 loss=0.0602 scd=0.2163 ssim=0.2866 grad=0.0139 std=0.00431 lo=0.208 hi=1.611
+  ep7 350/419 loss=0.0606 scd=0.2575 ssim=0.2874 grad=0.0159 std=0.00483 lo=0.209 hi=1.609
+  ep7 400/419 loss=0.0614 scd=0.2124 ssim=0.3007 grad=0.0149 std=0.00304 lo=0.209 hi=1.607
+epoch 7 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep8 50/419 loss=0.0617 scd=0.2460 ssim=0.2483 grad=0.0124 std=0.00535 lo=0.209 hi=1.602
+  ep8 100/419 loss=0.0606 scd=0.2187 ssim=0.2906 grad=0.0135 std=0.00629 lo=0.210 hi=1.600
+  ep8 150/419 loss=0.0618 scd=0.2911 ssim=0.3127 grad=0.0111 std=0.00591 lo=0.208 hi=1.598
+  ep8 200/419 loss=0.0604 scd=0.1238 ssim=0.2879 grad=0.0154 std=0.00601 lo=0.208 hi=1.595
+  ep8 250/419 loss=0.0614 scd=0.3608 ssim=0.2797 grad=0.0175 std=0.00378 lo=0.208 hi=1.593
+  ep8 300/419 loss=0.0611 scd=0.2577 ssim=0.2919 grad=0.0171 std=0.00406 lo=0.208 hi=1.592
+  ep8 350/419 loss=0.0606 scd=0.3632 ssim=0.2450 grad=0.0128 std=0.00408 lo=0.208 hi=1.593
+  ep8 400/419 loss=0.0609 scd=0.3634 ssim=0.2698 grad=0.0115 std=0.00485 lo=0.209 hi=1.590
+epoch 8 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep9 50/419 loss=0.0606 scd=0.2206 ssim=0.2933 grad=0.0194 std=0.00372 lo=0.210 hi=1.586
+  ep9 100/419 loss=0.0614 scd=0.2641 ssim=0.3194 grad=0.0170 std=0.00315 lo=0.210 hi=1.583
+  ep9 150/419 loss=0.0626 scd=0.2268 ssim=0.2699 grad=0.0115 std=0.00731 lo=0.211 hi=1.581
+  ep9 200/419 loss=0.0595 scd=0.2419 ssim=0.2258 grad=0.0121 std=0.00530 lo=0.212 hi=1.578
+  ep9 250/419 loss=0.0598 scd=0.3125 ssim=0.3200 grad=0.0176 std=0.00383 lo=0.211 hi=1.575
+  ep9 300/419 loss=0.0598 scd=0.2214 ssim=0.2612 grad=0.0108 std=0.00582 lo=0.211 hi=1.573
+  ep9 350/419 loss=0.0609 scd=0.4351 ssim=0.2655 grad=0.0166 std=0.00654 lo=0.212 hi=1.574
+  ep9 400/419 loss=0.0608 scd=0.2456 ssim=0.3160 grad=0.0119 std=0.00553 lo=0.213 hi=1.570
+epoch 9 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep10 50/419 loss=0.0610 scd=0.5119 ssim=0.2533 grad=0.0131 std=0.00493 lo=0.212 hi=1.565
+  ep10 100/419 loss=0.0608 scd=0.2615 ssim=0.2979 grad=0.0139 std=0.00308 lo=0.211 hi=1.556
+  ep10 150/419 loss=0.0615 scd=0.2893 ssim=0.3290 grad=0.0148 std=0.00439 lo=0.211 hi=1.554
+  ep10 200/419 loss=0.0609 scd=0.3937 ssim=0.2669 grad=0.0102 std=0.00530 lo=0.212 hi=1.553
+  ep10 250/419 loss=0.0605 scd=0.3709 ssim=0.2685 grad=0.0132 std=0.00557 lo=0.214 hi=1.549
+  ep10 300/419 loss=0.0614 scd=0.2617 ssim=0.2857 grad=0.0193 std=0.00385 lo=0.212 hi=1.547
+  ep10 350/419 loss=0.0597 scd=0.3666 ssim=0.2661 grad=0.0156 std=0.00549 lo=0.211 hi=1.546
+  ep10 400/419 loss=0.0606 scd=0.4253 ssim=0.3118 grad=0.0149 std=0.00770 lo=0.210 hi=1.541
+epoch 10 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep11 50/419 loss=0.0598 scd=0.2229 ssim=0.2530 grad=0.0180 std=0.00482 lo=0.210 hi=1.538
+  ep11 100/419 loss=0.0621 scd=0.3271 ssim=0.2177 grad=0.0143 std=0.00608 lo=0.211 hi=1.535
+  ep11 150/419 loss=0.0603 scd=0.4056 ssim=0.2563 grad=0.0128 std=0.00713 lo=0.210 hi=1.533
+  ep11 200/419 loss=0.0615 scd=0.2919 ssim=0.2678 grad=0.0167 std=0.00650 lo=0.210 hi=1.532
+  ep11 250/419 loss=0.0604 scd=0.3612 ssim=0.2496 grad=0.0141 std=0.00482 lo=0.210 hi=1.530
+  ep11 300/419 loss=0.0610 scd=0.2487 ssim=0.2684 grad=0.0140 std=0.00723 lo=0.209 hi=1.525
+  ep11 350/419 loss=0.0608 scd=0.5140 ssim=0.2821 grad=0.0146 std=0.00487 lo=0.210 hi=1.524
+  ep11 400/419 loss=0.0607 scd=0.2936 ssim=0.2049 grad=0.0108 std=0.00686 lo=0.210 hi=1.521
+epoch 11 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep12 50/419 loss=0.0601 scd=0.4777 ssim=0.2199 grad=0.0092 std=0.00563 lo=0.211 hi=1.516
+  ep12 100/419 loss=0.0603 scd=0.3554 ssim=0.2447 grad=0.0155 std=0.00490 lo=0.210 hi=1.514
+  ep12 150/419 loss=0.0610 scd=0.4616 ssim=0.2831 grad=0.0136 std=0.00435 lo=0.210 hi=1.513
+  ep12 200/419 loss=0.0599 scd=0.3788 ssim=0.2163 grad=0.0111 std=0.00577 lo=0.210 hi=1.510
+  ep12 250/419 loss=0.0615 scd=0.4810 ssim=0.2657 grad=0.0145 std=0.00621 lo=0.211 hi=1.511
+  ep12 300/419 loss=0.0611 scd=0.4089 ssim=0.2658 grad=0.0112 std=0.00794 lo=0.211 hi=1.508
+  ep12 350/419 loss=0.0597 scd=0.3436 ssim=0.2692 grad=0.0157 std=0.00737 lo=0.210 hi=1.509
+  ep12 400/419 loss=0.0608 scd=0.5196 ssim=0.2779 grad=0.0128 std=0.00387 lo=0.210 hi=1.506
+epoch 12 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep13 50/419 loss=0.0597 scd=0.2752 ssim=0.2758 grad=0.0135 std=0.00319 lo=0.210 hi=1.502
+  ep13 100/419 loss=0.0596 scd=0.3574 ssim=0.2537 grad=0.0132 std=0.00638 lo=0.208 hi=1.502
+  ep13 150/419 loss=0.0618 scd=0.3646 ssim=0.3570 grad=0.0186 std=0.00181 lo=0.209 hi=1.503
+  ep13 200/419 loss=0.0609 scd=0.3050 ssim=0.2898 grad=0.0134 std=0.00374 lo=0.208 hi=1.501
+  ep13 250/419 loss=0.0601 scd=0.2950 ssim=0.2404 grad=0.0157 std=0.00676 lo=0.209 hi=1.498
+  ep13 300/419 loss=0.0590 scd=0.3471 ssim=0.2723 grad=0.0134 std=0.00327 lo=0.208 hi=1.496
+  ep13 350/419 loss=0.0605 scd=0.3932 ssim=0.2945 grad=0.0156 std=0.00263 lo=0.208 hi=1.495
+  ep13 400/419 loss=0.0592 scd=0.3720 ssim=0.3018 grad=0.0146 std=0.00362 lo=0.208 hi=1.493
+epoch 13 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep14 50/419 loss=0.0605 scd=0.5325 ssim=0.2735 grad=0.0131 std=0.00428 lo=0.208 hi=1.489
+  ep14 100/419 loss=0.0602 scd=0.4971 ssim=0.3025 grad=0.0097 std=0.00406 lo=0.207 hi=1.488
+  ep14 150/419 loss=0.0603 scd=0.4419 ssim=0.2775 grad=0.0177 std=0.00256 lo=0.205 hi=1.485
+  ep14 200/419 loss=0.0597 scd=0.5037 ssim=0.2770 grad=0.0149 std=0.00400 lo=0.206 hi=1.484
+  ep14 250/419 loss=0.0616 scd=0.4005 ssim=0.1883 grad=0.0103 std=0.00974 lo=0.206 hi=1.484
+  ep14 300/419 loss=0.0607 scd=0.6027 ssim=0.2286 grad=0.0105 std=0.00540 lo=0.206 hi=1.485
+  ep14 350/419 loss=0.0600 scd=0.3348 ssim=0.3215 grad=0.0179 std=0.00319 lo=0.207 hi=1.486
+  ep14 400/419 loss=0.0593 scd=0.4104 ssim=0.2701 grad=0.0151 std=0.00292 lo=0.206 hi=1.486
+epoch 14 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep15 50/419 loss=0.0592 scd=0.4387 ssim=0.2535 grad=0.0132 std=0.00561 lo=0.208 hi=1.483
+  ep15 100/419 loss=0.0608 scd=0.2753 ssim=0.2821 grad=0.0144 std=0.00476 lo=0.208 hi=1.482
+  ep15 150/419 loss=0.0597 scd=0.5030 ssim=0.3284 grad=0.0200 std=0.00393 lo=0.209 hi=1.477
+  ep15 200/419 loss=0.0607 scd=0.4230 ssim=0.3225 grad=0.0141 std=0.00428 lo=0.208 hi=1.473
+  ep15 250/419 loss=0.0604 scd=0.3971 ssim=0.2984 grad=0.0143 std=0.00534 lo=0.207 hi=1.473
+  ep15 300/419 loss=0.0594 scd=0.3589 ssim=0.2282 grad=0.0149 std=0.00695 lo=0.207 hi=1.474
+  ep15 350/419 loss=0.0602 scd=0.4983 ssim=0.2461 grad=0.0150 std=0.00679 lo=0.207 hi=1.471
+  ep15 400/419 loss=0.0600 scd=0.3783 ssim=0.2225 grad=0.0149 std=0.00790 lo=0.206 hi=1.471
+epoch 15 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep16 50/419 loss=0.0601 scd=0.4162 ssim=0.2291 grad=0.0117 std=0.00509 lo=0.207 hi=1.472
+  ep16 100/419 loss=0.0604 scd=0.3996 ssim=0.3151 grad=0.0168 std=0.00457 lo=0.207 hi=1.471
+  ep16 150/419 loss=0.0607 scd=0.3724 ssim=0.2149 grad=0.0127 std=0.00661 lo=0.208 hi=1.472
+  ep16 200/419 loss=0.0603 scd=0.2791 ssim=0.2191 grad=0.0115 std=0.00878 lo=0.208 hi=1.472
+  ep16 250/419 loss=0.0598 scd=0.4381 ssim=0.3064 grad=0.0181 std=0.00149 lo=0.210 hi=1.467
+  ep16 300/419 loss=0.0607 scd=0.3389 ssim=0.2498 grad=0.0176 std=0.00731 lo=0.209 hi=1.466
+  ep16 350/419 loss=0.0606 scd=0.2556 ssim=0.2102 grad=0.0106 std=0.00686 lo=0.208 hi=1.465
+  ep16 400/419 loss=0.0595 scd=0.3977 ssim=0.2401 grad=0.0111 std=0.00700 lo=0.208 hi=1.465
+epoch 16 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep17 50/419 loss=0.0599 scd=0.3541 ssim=0.2317 grad=0.0127 std=0.00695 lo=0.207 hi=1.466
+  ep17 100/419 loss=0.0610 scd=0.3724 ssim=0.2772 grad=0.0151 std=0.00491 lo=0.208 hi=1.466
+  ep17 150/419 loss=0.0589 scd=0.2513 ssim=0.2556 grad=0.0126 std=0.00542 lo=0.207 hi=1.464
+  ep17 200/419 loss=0.0610 scd=0.3174 ssim=0.2552 grad=0.0131 std=0.00413 lo=0.207 hi=1.462
+  ep17 250/419 loss=0.0608 scd=0.6043 ssim=0.2840 grad=0.0132 std=0.00383 lo=0.206 hi=1.460
+  ep17 300/419 loss=0.0598 scd=0.3205 ssim=0.2656 grad=0.0150 std=0.00565 lo=0.206 hi=1.462
+  ep17 350/419 loss=0.0607 scd=0.2822 ssim=0.2830 grad=0.0173 std=0.00614 lo=0.206 hi=1.459
+  ep17 400/419 loss=0.0593 scd=0.3912 ssim=0.2894 grad=0.0161 std=0.00282 lo=0.205 hi=1.458
+epoch 17 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep18 50/419 loss=0.0606 scd=0.5295 ssim=0.2765 grad=0.0124 std=0.00416 lo=0.205 hi=1.455
+  ep18 100/419 loss=0.0589 scd=0.3349 ssim=0.2772 grad=0.0141 std=0.00695 lo=0.206 hi=1.456
+  ep18 150/419 loss=0.0605 scd=0.3915 ssim=0.2375 grad=0.0131 std=0.00793 lo=0.206 hi=1.453
+  ep18 200/419 loss=0.0611 scd=0.4221 ssim=0.2406 grad=0.0130 std=0.00486 lo=0.205 hi=1.454
+  ep18 250/419 loss=0.0604 scd=0.2504 ssim=0.2320 grad=0.0105 std=0.00808 lo=0.206 hi=1.453
+  ep18 300/419 loss=0.0602 scd=0.3338 ssim=0.2930 grad=0.0173 std=0.00200 lo=0.205 hi=1.453
+  ep18 350/419 loss=0.0604 scd=0.4459 ssim=0.3122 grad=0.0136 std=0.00544 lo=0.207 hi=1.452
+  ep18 400/419 loss=0.0598 scd=0.5028 ssim=0.2916 grad=0.0106 std=0.00375 lo=0.205 hi=1.450
+epoch 18 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth
+  ep19 50/419 loss=0.0596 scd=0.4184 ssim=0.3392 grad=0.0166 std=0.00576 lo=0.205 hi=1.446
+  ep19 100/419 loss=0.0600 scd=0.2524 ssim=0.2571 grad=0.0114 std=0.00484 lo=0.204 hi=1.444
+  ep19 150/419 loss=0.0607 scd=0.3851 ssim=0.2472 grad=0.0113 std=0.00459 lo=0.205 hi=1.445
+  ep19 200/419 loss=0.0602 scd=0.2847 ssim=0.2074 grad=0.0108 std=0.00870 lo=0.204 hi=1.445
+  ep19 250/419 loss=0.0601 scd=0.4466 ssim=0.2559 grad=0.0139 std=0.00497 lo=0.204 hi=1.444
+  ep19 300/419 loss=0.0616 scd=0.3281 ssim=0.3011 grad=0.0135 std=0.00405 lo=0.205 hi=1.444
+  ep19 350/419 loss=0.0583 scd=0.4151 ssim=0.2099 grad=0.0123 std=0.00679 lo=0.205 hi=1.445
+  ep19 400/419 loss=0.0607 scd=0.3941 ssim=0.2871 grad=0.0143 std=0.00535 lo=0.204 hi=1.447
+epoch 19 done -> /mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth

@@ -1,0 +1,8 @@
+Potsdam in-domain vs fixed: n=2268 groups=7 higher=5 lower=2 tie=0
+  top_potsdam_2_14: mean_diff=-0.001178 n=324
+  top_potsdam_3_14: mean_diff=-0.000888 n=324
+  top_potsdam_4_14: mean_diff=+0.003912 n=324
+  top_potsdam_4_15: mean_diff=+0.002971 n=324
+  top_potsdam_5_15: mean_diff=+0.010943 n=324
+  top_potsdam_6_15: mean_diff=+0.010058 n=324
+  top_potsdam_7_13: mean_diff=+0.016039 n=324

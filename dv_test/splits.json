@@ -1,0 +1,38 @@
+{
+  "test": {
+    "before_dedup": 159612,
+    "bus": 4467,
+    "car": 137144,
+    "digest": "bfddda6523e250ea334b4f89da7c16b41da8f145e7a9c3542da0088d4c5079fa",
+    "freight car": 5062,
+    "images": 8980,
+    "point": 16,
+    "too_small": 4,
+    "truck": 8657,
+    "van": 4282,
+    "written": 159612
+  },
+  "train": {
+    "before_dedup": 73066,
+    "bus": 2744,
+    "car": 62413,
+    "digest": "2373bb4f2b0bf8d92deb1b00b6e853b8cce786fc15a024a66137b7530b29a5c0",
+    "freight car": 2517,
+    "images": 4000,
+    "point": 9,
+    "truck": 3651,
+    "van": 1741,
+    "written": 73066
+  },
+  "val": {
+    "before_dedup": 24490,
+    "bus": 789,
+    "car": 20588,
+    "digest": "3cf250a77dfb566b68431046303715f814c31d2d89465abbd5f2a2738209d094",
+    "freight car": 918,
+    "images": 1469,
+    "truck": 1470,
+    "van": 725,
+    "written": 24490
+  }
+}

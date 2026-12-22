@@ -1,0 +1,2 @@
+n=2268 groups=7 mean=1.9485 grouped_boot_95%=[1.9378,1.9585]
+paired diff (fused - fused2): n=2268 mean=0.2086 grouped_boot_95%=[0.1631,0.2584]

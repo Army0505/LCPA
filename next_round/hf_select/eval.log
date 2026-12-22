@@ -1,0 +1,16 @@
+progress 200/2016
+progress 400/2016
+progress 600/2016
+progress 800/2016
+progress 1000/2016
+progress 1200/2016
+progress 1400/2016
+progress 1600/2016
+progress 1800/2016
+progress 2000/2016
+mag EN=7.2887 SD=48.9868 SF=31.0907 AG=7.8484 SCD=1.9538 VIF=0.5764 MI=2.6877 Qabf=0.5321 FMI=0.1106 attenuation224=0.9164
+learn EN=7.2585 SD=46.4412 SF=28.0693 AG=7.2653 SCD=1.9285 VIF=0.5543 MI=2.6664 Qabf=0.5141 FMI=0.1084 attenuation224=0.9211
+baseline EN=7.2475 SD=47.9475 SF=31.6402 AG=7.9298 SCD=1.9525 VIF=0.5673 MI=2.6820 Qabf=0.5326 FMI=0.1097 attenuation224=0.9150
+CRITERIA mag {'Qabf_gain': False, 'SCD_guard': True, 'FMI_non_decrease': True, 'attenuation224_lower': False} KEEP_BASELINE
+CRITERIA learn {'Qabf_gain': False, 'SCD_guard': False, 'FMI_non_decrease': False, 'attenuation224_lower': False} KEEP_BASELINE
+HF_EVAL_DONE

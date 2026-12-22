@@ -1,0 +1,2 @@
+n=3456 groups=16 mean=1.9661 grouped_boot_95%=[1.9606,1.9715]
+paired diff (fused - fused2): n=3456 mean=0.0487 grouped_boot_95%=[0.0329,0.0657]

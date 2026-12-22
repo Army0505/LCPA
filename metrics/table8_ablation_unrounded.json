@@ -1,0 +1,38 @@
+{
+  "n": 842,
+  "dataset": "M3FD test (842 pairs)",
+  "metrics": "LF = learned gains, fixed thresholds; UL = unit gains, learned thresholds; UF = unit gains, fixed thresholds",
+  "note": "Per-image values recomputed with test_metric/Evaluator.py using per-image min-max fusion normalization. Rankings use these unrounded means.",
+  "rows": {
+    "UF": {
+      "SCD": {
+        "mean": 1.961580632304038,
+        "sd": 0.0677345169173216
+      },
+      "VIF": {
+        "mean": 0.5789610603338639,
+        "sd": 0.14012939757841886
+      }
+    },
+    "UL": {
+      "SCD": {
+        "mean": 1.958609867102138,
+        "sd": 0.06259240612164871
+      },
+      "VIF": {
+        "mean": 0.5749441892612542,
+        "sd": 0.13847831528065968
+      }
+    },
+    "LF": {
+      "SCD": {
+        "mean": 1.9620449237529691,
+        "sd": 0.0629057943259067
+      },
+      "VIF": {
+        "mean": 0.5748348561957874,
+        "sd": 0.13732718450348158
+      }
+    }
+  }
+}

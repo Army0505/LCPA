@@ -1,0 +1,75 @@
+{
+  "protocol": "M3FD clean test 842, five classes, YOLOv5su, 50 epochs, seed 0/1/2, epoch-50 last/best evaluated with Ultralytics val on abl_nogain_sb dataset",
+  "rows": [
+    {
+      "method": "LCPA w/o spatial modulation",
+      "seed": 0,
+      "run": "abl_nogain_sb_s0",
+      "protocol": "best",
+      "map50": 0.8244804929394434,
+      "map50_95": 0.5740319211290124,
+      "data": "/tmp/lcpa_sb_20261220/det_ds/abl_nogain_sb/data.yaml",
+      "ckpt": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/det/runs_v2/abl_nogain_sb_s0/weights/best.pt"
+    },
+    {
+      "method": "LCPA w/o spatial modulation",
+      "seed": 0,
+      "run": "abl_nogain_sb_s0",
+      "protocol": "last",
+      "map50": 0.8244804929394434,
+      "map50_95": 0.5740319211290124,
+      "data": "/tmp/lcpa_sb_20261220/det_ds/abl_nogain_sb/data.yaml",
+      "ckpt": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/det/runs_v2/abl_nogain_sb_s0/weights/last.pt"
+    },
+    {
+      "method": "LCPA w/o spatial modulation",
+      "seed": 1,
+      "run": "abl_nogain_sb_s1",
+      "protocol": "best",
+      "map50": 0.8135730987821482,
+      "map50_95": 0.5662453226067217,
+      "data": "/tmp/lcpa_sb_20261220/det_ds/abl_nogain_sb/data.yaml",
+      "ckpt": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/det/runs_v2/abl_nogain_sb_s1/weights/best.pt"
+    },
+    {
+      "method": "LCPA w/o spatial modulation",
+      "seed": 1,
+      "run": "abl_nogain_sb_s1",
+      "protocol": "last",
+      "map50": 0.8135730987821482,
+      "map50_95": 0.5662453226067217,
+      "data": "/tmp/lcpa_sb_20261220/det_ds/abl_nogain_sb/data.yaml",
+      "ckpt": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/det/runs_v2/abl_nogain_sb_s1/weights/last.pt"
+    },
+    {
+      "method": "LCPA w/o spatial modulation",
+      "seed": 2,
+      "run": "abl_nogain_sb_s2",
+      "protocol": "best",
+      "map50": 0.8144304099223479,
+      "map50_95": 0.5681557528646412,
+      "data": "/tmp/lcpa_sb_20261220/det_ds/abl_nogain_sb/data.yaml",
+      "ckpt": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/det/runs_v2/abl_nogain_sb_s2/weights/best.pt"
+    },
+    {
+      "method": "LCPA w/o spatial modulation",
+      "seed": 2,
+      "run": "abl_nogain_sb_s2",
+      "protocol": "last",
+      "map50": 0.8144304099223479,
+      "map50_95": 0.5681557528646412,
+      "data": "/tmp/lcpa_sb_20261220/det_ds/abl_nogain_sb/data.yaml",
+      "ckpt": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/det/runs_v2/abl_nogain_sb_s2/weights/last.pt"
+    }
+  ],
+  "means": {
+    "last": {
+      "mean_map50": 0.8174946672146465,
+      "mean_map50_95": 0.5694776655334585
+    },
+    "best": {
+      "mean_map50": 0.8174946672146465,
+      "mean_map50_95": 0.5694776655334585
+    }
+  }
+}

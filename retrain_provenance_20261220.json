@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-20",
+  "reason": "Retrained affected models with the current three-channel, 10,949-parameter single-branch implementation so that released checkpoints, fused images, metrics and detection records use the same forward pass as the manuscript.",
+  "unchanged_checkpoints": [
+    "lcpa_whu_clean.pth",
+    "abl_2x2_UL.pth",
+    "abl_2x2_LF.pth",
+    "lcpa_ms_seed0.pth",
+    "lcpa_ms_seed1.pth",
+    "lcpa_ms_seed2.pth",
+    "lcpa_ms_seed1234.pth"
+  ],
+  "replaced_checkpoints": {
+    "lcpa_clean.pth": {
+      "source_run": "lcpa_clean_sb",
+      "sha256": "18b75bbe567c0f76ee6275ff72eabe4c4b2fc1cb0083cb69333b67a719fee5db",
+      "parameters_state_dict": 10949,
+      "head_weight_shape": [
+        3,
+        24,
+        1,
+        1
+      ],
+      "legacy_knee_keys": [],
+      "epoch": 19
+    },
+    "lcpa_clean_seed0.pth": {
+      "source_run": "lcpa_clean_seed0_sb",
+      "sha256": "30a9b29af77636fce830b8e3c35f1679d5dc96877fffdb7a4989f3df7fd5a31b",
+      "parameters_state_dict": 10949,
+      "head_weight_shape": [
+        3,
+        24,
+        1,
+        1
+      ],
+      "legacy_knee_keys": [],
+      "epoch": 19
+    },
+    "lcpa_clean_seed1.pth": {
+      "source_run": "lcpa_clean_seed1_sb",
+      "sha256": "8c0e78b984eb56b0e1ab02e7d63be767fa9670662793aa91f6e718fbac1f2792",
+      "parameters_state_dict": 10949,
+      "head_weight_shape": [
+        3,
+        24,
+        1,
+        1
+      ],
+      "legacy_knee_keys": [],
+      "epoch": 19
+    },
+    "lcpa_clean_seed2.pth": {
+      "source_run": "lcpa_clean_seed2_sb",
+      "sha256": "1668b9f561f821d7a107d9b2b734193f315612c92950074e5567bdcd9440c1f7",
+      "parameters_state_dict": 10949,
+      "head_weight_shape": [
+        3,
+        24,
+        1,
+        1
+      ],
+      "legacy_knee_keys": [],
+      "epoch": 19
+    },
+    "lcpa_potsdam.pth": {
+      "source_run": "lcpa_potsdam_sb",
+      "sha256": "8a98ca9e318dac51ac193e0fee1069a47ba489b3cfc3007238d3a40cfdaae903",
+      "parameters_state_dict": 10949,
+      "head_weight_shape": [
+        3,
+        24,
+        1,
+        1
+      ],
+      "legacy_knee_keys": [],
+      "epoch": 19
+    },
+    "abl_scdonly_clean.pth": {
+      "source_run": "abl_scdonly_clean_sb",
+      "sha256": "abc0944fe033b6ab54bc3c74bf8367607ea384315d26c421e00e67bd0eb9df72",
+      "parameters_state_dict": 10949,
+      "head_weight_shape": [
+        3,
+        24,
+        1,
+        1
+      ],
+      "legacy_knee_keys": [],
+      "epoch": 19
+    },
+    "abl_noscd_clean.pth": {
+      "source_run": "abl_noscd_clean_sb",
+      "sha256": "6f4854b86e8f8d6c57a9d71c6e5aa832a532fe911fbdef17091270ff3c025239",
+      "parameters_state_dict": 10949,
+      "head_weight_shape": [
+        3,
+        24,
+        1,
+        1
+      ],
+      "legacy_knee_keys": [],
+      "epoch": 19
+    }
+  },
+  "training_logs": {
+    "train_sb_abl_noscd_clean_sb.log": "abl_noscd_clean_sb.log",
+    "train_sb_abl_scdonly_clean_sb.log": "abl_scdonly_clean_sb.log",
+    "train_sb_lcpa_clean_sb.log": "lcpa_clean_sb.log",
+    "train_sb_lcpa_clean_seed0_sb.log": "lcpa_clean_seed0_sb.log",
+    "train_sb_lcpa_clean_seed1_sb.log": "lcpa_clean_seed1_sb.log",
+    "train_sb_lcpa_clean_seed2_sb.log": "lcpa_clean_seed2_sb.log",
+    "train_sb_lcpa_potsdam_sb.log": "lcpa_potsdam_sb.log"
+  }
+}

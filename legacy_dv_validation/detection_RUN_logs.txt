@@ -1,0 +1,54 @@
+## det_sumnorm_clean.log
+RESULT sumnorm_clean_s0: mAP@0.5=0.8187  mAP@0.5:0.95=0.5712
+RESULT sumnorm_clean_s1: mAP@0.5=0.8259  mAP@0.5:0.95=0.5753
+RESULT sumnorm_clean_s2: mAP@0.5=0.8191  mAP@0.5:0.95=0.5676
+## dv_rgb_det.log
+RESULT dv_rgb: mAP@0.5=0.5620  mAP@0.5:0.95=0.3446
+## dv_ir_det.log
+RESULT dv_ir: mAP@0.5=0.6769  mAP@0.5:0.95=0.4863
+## dv_fixadd_det.log
+RESULT dv_fixadd: mAP@0.5=0.6846  mAP@0.5:0.95=0.4918
+## det_uf_s0.log
+RESULT abl2x2_UF_s0: mAP@0.5=0.8229  mAP@0.5:0.95=0.5738
+## det_uf_s1.log
+RESULT abl2x2_UF_s1: mAP@0.5=0.8186  mAP@0.5:0.95=0.5646
+## det_uf_s2.log
+RESULT abl2x2_UF_s2: mAP@0.5=0.8179  mAP@0.5:0.95=0.5728
+## lcpa_clean_sb_s0.log
+RESULT lcpa_clean_sb_s0: mAP@0.5=0.8238  mAP@0.5:0.95=0.5699
+## lcpa_clean_sb_s1.log
+RESULT lcpa_clean_sb_s1: mAP@0.5=0.8212  mAP@0.5:0.95=0.5754
+## lcpa_clean_sb_s2.log
+RESULT lcpa_clean_sb_s2: mAP@0.5=0.8261  mAP@0.5:0.95=0.5736
+## abl_scdonly_clean_sb_s0.log
+RESULT abl_scdonly_clean_sb_s0: mAP@0.5=0.8217  mAP@0.5:0.95=0.5729
+## abl_scdonly_clean_sb_s1.log
+RESULT abl_scdonly_clean_sb_s1: mAP@0.5=0.8242  mAP@0.5:0.95=0.5722
+## abl_scdonly_clean_sb_s2.log
+RESULT abl_scdonly_clean_sb_s2: mAP@0.5=0.8232  mAP@0.5:0.95=0.5730
+## abl_nogain_sb_s0.log
+RESULT abl_nogain_sb_s0: mAP@0.5=0.8245  mAP@0.5:0.95=0.5740
+## abl_nogain_sb_s1.log
+RESULT abl_nogain_sb_s1: mAP@0.5=0.8136  mAP@0.5:0.95=0.5662
+## abl_nogain_sb_s2.log
+RESULT abl_nogain_sb_s2: mAP@0.5=0.8144  mAP@0.5:0.95=0.5682
+## dv_lcpa_clean_sb_s0.log
+RESULT dv_lcpa_clean_sb_s0: mAP@0.5=0.7037  mAP@0.5:0.95=0.5060
+## dv_lcpa_clean_sb_s1.log
+RESULT dv_lcpa_clean_sb_s1: mAP@0.5=0.7184  mAP@0.5:0.95=0.5161
+## dv_lcpa_clean_sb_s2.log
+RESULT dv_lcpa_clean_sb_s2: mAP@0.5=0.6782  mAP@0.5:0.95=0.4848
+## lcpa_clean_sb_w2_s0.log
+RESULT lcpa_clean_sb_w2_s0: mAP@0.5=0.8190  mAP@0.5:0.95=0.5681
+## dv_2x2_UL_s0.log
+RESULT dv_2x2_UL_s0: mAP@0.5=0.6630  mAP@0.5:0.95=0.4736
+## dv_2x2_UL_s1.log
+RESULT dv_2x2_UL_s1: mAP@0.5=0.7025  mAP@0.5:0.95=0.5035
+## dv_2x2_UL_s2.log
+RESULT dv_2x2_UL_s2: mAP@0.5=0.6593  mAP@0.5:0.95=0.4689
+## dv_2x2_LF_s0.log
+RESULT dv_2x2_LF_s0: mAP@0.5=0.6864  mAP@0.5:0.95=0.4919
+## dv_2x2_LF_s1.log
+RESULT dv_2x2_LF_s1: mAP@0.5=0.6643  mAP@0.5:0.95=0.4723
+## dv_2x2_LF_s2.log
+RESULT dv_2x2_LF_s2: mAP@0.5=0.6867  mAP@0.5:0.95=0.4931

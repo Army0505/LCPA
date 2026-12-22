@@ -1,0 +1,9 @@
+method,seed,run,protocol,map50,map50_95
+Fixed two-threshold,0,abl2x2_UF_s0,last,82.03,57.24
+Fixed two-threshold,1,abl2x2_UF_s1,last,81.86,56.46
+Fixed two-threshold,2,abl2x2_UF_s2,last,81.79,57.28
+Fixed two-threshold,0,abl2x2_UF_s0,best,82.29,57.38
+Fixed two-threshold,1,abl2x2_UF_s1,best,81.86,56.46
+Fixed two-threshold,2,abl2x2_UF_s2,best,81.79,57.28
+LCPA,0,lcpa_clean_sb_w2_s0,last,81.90,56.81
+LCPA,0,lcpa_clean_sb_w2_s0,best,81.90,56.81

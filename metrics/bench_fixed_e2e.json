@@ -1,0 +1,14 @@
+{
+  "device": "NVIDIA RTX A6000",
+  "size": [1024, 768],
+  "dtype": "float32",
+  "batch": 1,
+  "lo": 0.35,
+  "hi": 1.40,
+  "forward_ms_mean": 0.1504,
+  "forward_warmup": 50,
+  "forward_iters": 200,
+  "e2e_ms_mean": 77.51,
+  "e2e_ms_median": 77.61,
+  "e2e_n": 20
+}

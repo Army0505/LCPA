@@ -1,0 +1,9 @@
+{
+  "run": "lcpa_clean_sb_w2_s0",
+  "seed": 0,
+  "workers": 2,
+  "protocol": "last",
+  "map50": 0.8189755981889808,
+  "map50_95": 0.5681433893085619,
+  "data": "/tmp/lcpa_sb_20261220/det_ds/lcpa_clean_sb/data.yaml"
+}

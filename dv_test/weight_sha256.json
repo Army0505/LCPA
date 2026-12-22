@@ -1,0 +1,8 @@
+{
+  "external/FreeFusion/model_whu.pth": "7154b80d8c329928a50608dbfa0e50b1b1dc825e87af5744fef9c0bd68a10f36",
+  "external/PIAFusion/fusion_model_epoch_29.pth": "bd164e9d3fad604fb7a597e43a8e8f453f3d357938a77169fd56ab5eef664f11",
+  "ckpts/abl_2x2_LF.pth": "8eed5a812aac34395f019b839ff02b6a1b7016565d9a1d671091a19ae9221938",
+  "ckpts/abl_2x2_UL.pth": "572697bbac75030d87356167f90809e0cb0542afbe1263084b743fb66450dc8f",
+  "ckpts/lcpa_clean.pth": "18b75bbe567c0f76ee6275ff72eabe4c4b2fc1cb0083cb69333b67a719fee5db",
+  "external/yolov5su.pt": "054272ddbbb3035cea7ff6b97e5becea63d2cc57a4f06a2a8133f4d1a56e74ed"
+}

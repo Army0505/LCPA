@@ -1,0 +1,7 @@
+numpy==1.26.4
+scipy==1.13.1
+opencv-python==4.5.5
+torch==2.6.0+cu124
+ultralytics==8.4.60
+scikit-learn==1.0.2
+scikit-image==0.19.3

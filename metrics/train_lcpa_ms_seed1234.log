@@ -1,0 +1,181 @@
+LCPA stems=3358 steps/epoch=419
+  ep0 50/419 loss=0.1950 scd=0.1498 ssim=0.2985 grad=0.0237 std=0.00165 lo=0.193 hi=1.882
+  ep0 100/419 loss=0.1413 scd=0.0642 ssim=0.3220 grad=0.0187 std=0.00464 lo=0.202 hi=1.879
+  ep0 150/419 loss=0.1383 scd=0.0471 ssim=0.3255 grad=0.0209 std=0.00298 lo=0.208 hi=1.879
+  ep0 200/419 loss=0.1294 scd=0.0350 ssim=0.3042 grad=0.0188 std=0.00354 lo=0.214 hi=1.882
+  ep0 250/419 loss=0.1231 scd=0.0521 ssim=0.2842 grad=0.0163 std=0.00432 lo=0.214 hi=1.884
+  ep0 300/419 loss=0.1341 scd=0.0284 ssim=0.3681 grad=0.0195 std=0.00438 lo=0.218 hi=1.886
+  ep0 350/419 loss=0.1480 scd=0.3009 ssim=0.3293 grad=0.0213 std=0.00451 lo=0.220 hi=1.888
+  ep0 400/419 loss=0.1199 scd=0.0714 ssim=0.3413 grad=0.0203 std=0.00224 lo=0.224 hi=1.888
+epoch 0 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep1 50/419 loss=0.1215 scd=0.0608 ssim=0.2378 grad=0.0125 std=0.00180 lo=0.228 hi=1.891
+  ep1 100/419 loss=0.1411 scd=0.0400 ssim=0.2958 grad=0.0178 std=0.00448 lo=0.230 hi=1.896
+  ep1 150/419 loss=0.1302 scd=0.0200 ssim=0.2871 grad=0.0154 std=0.00216 lo=0.234 hi=1.895
+  ep1 200/419 loss=0.1256 scd=0.0324 ssim=0.2993 grad=0.0175 std=0.00492 lo=0.236 hi=1.898
+  ep1 250/419 loss=0.1399 scd=0.0383 ssim=0.3280 grad=0.0195 std=0.00472 lo=0.239 hi=1.901
+  ep1 300/419 loss=0.1313 scd=0.0581 ssim=0.2958 grad=0.0194 std=0.00130 lo=0.243 hi=1.902
+  ep1 350/419 loss=0.1289 scd=0.0800 ssim=0.3746 grad=0.0204 std=0.00385 lo=0.248 hi=1.902
+  ep1 400/419 loss=0.1252 scd=0.0694 ssim=0.3394 grad=0.0235 std=0.00178 lo=0.251 hi=1.902
+epoch 1 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep2 50/419 loss=0.1245 scd=0.0485 ssim=0.2746 grad=0.0123 std=0.00329 lo=0.253 hi=1.906
+  ep2 100/419 loss=0.1466 scd=0.0323 ssim=0.3423 grad=0.0158 std=0.00368 lo=0.252 hi=1.907
+  ep2 150/419 loss=0.1299 scd=0.0322 ssim=0.3136 grad=0.0148 std=0.00402 lo=0.255 hi=1.913
+  ep2 200/419 loss=0.1243 scd=0.0353 ssim=0.3148 grad=0.0152 std=0.00455 lo=0.260 hi=1.918
+  ep2 250/419 loss=0.1265 scd=0.1726 ssim=0.2753 grad=0.0131 std=0.00219 lo=0.265 hi=1.920
+  ep2 300/419 loss=0.1253 scd=0.0210 ssim=0.2935 grad=0.0156 std=0.00518 lo=0.262 hi=1.924
+  ep2 350/419 loss=0.1205 scd=0.0542 ssim=0.3571 grad=0.0256 std=0.00118 lo=0.264 hi=1.931
+  ep2 400/419 loss=0.1149 scd=0.0091 ssim=0.2660 grad=0.0108 std=0.00631 lo=0.268 hi=1.931
+epoch 2 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep3 50/419 loss=0.1170 scd=0.0283 ssim=0.3507 grad=0.0179 std=0.00461 lo=0.275 hi=1.933
+  ep3 100/419 loss=0.1308 scd=0.0928 ssim=0.3361 grad=0.0241 std=0.00408 lo=0.277 hi=1.935
+  ep3 150/419 loss=0.1198 scd=0.0428 ssim=0.3004 grad=0.0224 std=0.00441 lo=0.279 hi=1.938
+  ep3 200/419 loss=0.1322 scd=0.0479 ssim=0.3210 grad=0.0156 std=0.00409 lo=0.279 hi=1.945
+  ep3 250/419 loss=0.1164 scd=0.0172 ssim=0.2165 grad=0.0114 std=0.00406 lo=0.282 hi=1.949
+  ep3 300/419 loss=0.1232 scd=0.0476 ssim=0.2654 grad=0.0184 std=0.00279 lo=0.279 hi=1.951
+  ep3 350/419 loss=0.1327 scd=0.0266 ssim=0.3207 grad=0.0182 std=0.00354 lo=0.282 hi=1.951
+  ep3 400/419 loss=0.1285 scd=0.0310 ssim=0.3459 grad=0.0147 std=0.00556 lo=0.283 hi=1.951
+epoch 3 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep4 50/419 loss=0.1276 scd=0.2160 ssim=0.3156 grad=0.0177 std=0.00073 lo=0.283 hi=1.953
+  ep4 100/419 loss=0.1164 scd=0.0457 ssim=0.3221 grad=0.0183 std=0.00234 lo=0.282 hi=1.959
+  ep4 150/419 loss=0.1180 scd=0.0246 ssim=0.2799 grad=0.0177 std=0.00392 lo=0.285 hi=1.958
+  ep4 200/419 loss=0.1214 scd=0.0618 ssim=0.3504 grad=0.0247 std=0.00207 lo=0.281 hi=1.955
+  ep4 250/419 loss=0.1202 scd=0.0610 ssim=0.3779 grad=0.0268 std=0.00277 lo=0.281 hi=1.960
+  ep4 300/419 loss=0.1172 scd=0.0296 ssim=0.2864 grad=0.0192 std=0.00218 lo=0.286 hi=1.962
+  ep4 350/419 loss=0.1226 scd=0.0183 ssim=0.2933 grad=0.0147 std=0.00572 lo=0.287 hi=1.963
+  ep4 400/419 loss=0.1283 scd=0.1180 ssim=0.2783 grad=0.0147 std=0.00891 lo=0.284 hi=1.963
+epoch 4 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep5 50/419 loss=0.1242 scd=0.0568 ssim=0.2886 grad=0.0156 std=0.00316 lo=0.285 hi=1.963
+  ep5 100/419 loss=0.1308 scd=0.0290 ssim=0.2905 grad=0.0201 std=0.00355 lo=0.288 hi=1.964
+  ep5 150/419 loss=0.1219 scd=0.0532 ssim=0.3367 grad=0.0182 std=0.00460 lo=0.286 hi=1.961
+  ep5 200/419 loss=0.1149 scd=0.1073 ssim=0.3358 grad=0.0198 std=0.00156 lo=0.291 hi=1.962
+  ep5 250/419 loss=0.1238 scd=0.0494 ssim=0.3298 grad=0.0114 std=0.00852 lo=0.293 hi=1.961
+  ep5 300/419 loss=0.1270 scd=0.0644 ssim=0.3411 grad=0.0199 std=0.00705 lo=0.290 hi=1.955
+  ep5 350/419 loss=0.1203 scd=0.0397 ssim=0.3508 grad=0.0240 std=0.00236 lo=0.292 hi=1.958
+  ep5 400/419 loss=0.1156 scd=0.0619 ssim=0.3302 grad=0.0201 std=0.00394 lo=0.294 hi=1.955
+epoch 5 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep6 50/419 loss=0.1248 scd=0.0451 ssim=0.3300 grad=0.0196 std=0.00370 lo=0.297 hi=1.959
+  ep6 100/419 loss=0.1171 scd=0.0248 ssim=0.3074 grad=0.0169 std=0.00529 lo=0.297 hi=1.954
+  ep6 150/419 loss=0.1192 scd=0.0811 ssim=0.3130 grad=0.0169 std=0.00275 lo=0.297 hi=1.955
+  ep6 200/419 loss=0.1285 scd=0.0277 ssim=0.3476 grad=0.0206 std=0.00379 lo=0.296 hi=1.958
+  ep6 250/419 loss=0.1195 scd=0.0190 ssim=0.2645 grad=0.0139 std=0.00580 lo=0.297 hi=1.957
+  ep6 300/419 loss=0.1270 scd=0.0338 ssim=0.3530 grad=0.0205 std=0.00360 lo=0.297 hi=1.954
+  ep6 350/419 loss=0.1130 scd=0.0320 ssim=0.3369 grad=0.0195 std=0.00296 lo=0.299 hi=1.953
+  ep6 400/419 loss=0.1399 scd=0.0462 ssim=0.2576 grad=0.0152 std=0.00259 lo=0.297 hi=1.953
+epoch 6 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep7 50/419 loss=0.1211 scd=0.1592 ssim=0.2846 grad=0.0124 std=0.00413 lo=0.293 hi=1.959
+  ep7 100/419 loss=0.1216 scd=0.0348 ssim=0.3176 grad=0.0191 std=0.00266 lo=0.296 hi=1.959
+  ep7 150/419 loss=0.1252 scd=0.0327 ssim=0.3076 grad=0.0179 std=0.00389 lo=0.295 hi=1.953
+  ep7 200/419 loss=0.1221 scd=0.0352 ssim=0.2713 grad=0.0159 std=0.00494 lo=0.291 hi=1.954
+  ep7 250/419 loss=0.1224 scd=0.0630 ssim=0.3162 grad=0.0137 std=0.00403 lo=0.296 hi=1.962
+  ep7 300/419 loss=0.1123 scd=0.0544 ssim=0.3212 grad=0.0187 std=0.00320 lo=0.295 hi=1.964
+  ep7 350/419 loss=0.1203 scd=0.1848 ssim=0.3702 grad=0.0229 std=0.00278 lo=0.295 hi=1.964
+  ep7 400/419 loss=0.1167 scd=0.0289 ssim=0.3193 grad=0.0205 std=0.00369 lo=0.294 hi=1.965
+epoch 7 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep8 50/419 loss=0.1323 scd=0.1134 ssim=0.2521 grad=0.0159 std=0.00343 lo=0.291 hi=1.964
+  ep8 100/419 loss=0.1177 scd=0.0506 ssim=0.3138 grad=0.0182 std=0.00473 lo=0.291 hi=1.958
+  ep8 150/419 loss=0.1205 scd=0.0738 ssim=0.3304 grad=0.0187 std=0.00705 lo=0.293 hi=1.961
+  ep8 200/419 loss=0.1180 scd=0.0096 ssim=0.3086 grad=0.0173 std=0.00518 lo=0.294 hi=1.956
+  ep8 250/419 loss=0.1259 scd=0.0522 ssim=0.3710 grad=0.0199 std=0.00339 lo=0.292 hi=1.956
+  ep8 300/419 loss=0.1390 scd=0.0583 ssim=0.3784 grad=0.0247 std=0.00482 lo=0.291 hi=1.956
+  ep8 350/419 loss=0.1179 scd=0.0273 ssim=0.2828 grad=0.0135 std=0.00405 lo=0.289 hi=1.956
+  ep8 400/419 loss=0.1207 scd=0.0730 ssim=0.3209 grad=0.0160 std=0.00419 lo=0.291 hi=1.954
+epoch 8 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep9 50/419 loss=0.1191 scd=0.0335 ssim=0.3226 grad=0.0229 std=0.00396 lo=0.290 hi=1.946
+  ep9 100/419 loss=0.1262 scd=0.0897 ssim=0.3394 grad=0.0262 std=0.00162 lo=0.290 hi=1.943
+  ep9 150/419 loss=0.1264 scd=0.0310 ssim=0.3021 grad=0.0178 std=0.00526 lo=0.292 hi=1.941
+  ep9 200/419 loss=0.1245 scd=0.0203 ssim=0.2715 grad=0.0126 std=0.00295 lo=0.293 hi=1.936
+  ep9 250/419 loss=0.1177 scd=0.0316 ssim=0.3436 grad=0.0193 std=0.00343 lo=0.295 hi=1.941
+  ep9 300/419 loss=0.1130 scd=0.0216 ssim=0.2907 grad=0.0132 std=0.00633 lo=0.296 hi=1.944
+  ep9 350/419 loss=0.1161 scd=0.1087 ssim=0.3005 grad=0.0211 std=0.00201 lo=0.294 hi=1.938
+  ep9 400/419 loss=0.1130 scd=0.0398 ssim=0.3393 grad=0.0155 std=0.00625 lo=0.297 hi=1.930
+epoch 9 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep10 50/419 loss=0.1348 scd=0.1868 ssim=0.3723 grad=0.0191 std=0.00388 lo=0.295 hi=1.934
+  ep10 100/419 loss=0.1177 scd=0.0545 ssim=0.3306 grad=0.0201 std=0.00305 lo=0.293 hi=1.927
+  ep10 150/419 loss=0.1184 scd=0.0208 ssim=0.3491 grad=0.0181 std=0.00442 lo=0.296 hi=1.926
+  ep10 200/419 loss=0.1170 scd=0.0560 ssim=0.2850 grad=0.0135 std=0.00641 lo=0.295 hi=1.919
+  ep10 250/419 loss=0.1247 scd=0.1854 ssim=0.4117 grad=0.0217 std=0.00213 lo=0.291 hi=1.915
+  ep10 300/419 loss=0.1250 scd=0.0414 ssim=0.3086 grad=0.0214 std=0.00435 lo=0.290 hi=1.909
+  ep10 350/419 loss=0.1169 scd=0.0437 ssim=0.3318 grad=0.0194 std=0.00389 lo=0.290 hi=1.906
+  ep10 400/419 loss=0.1245 scd=0.1007 ssim=0.3413 grad=0.0205 std=0.00367 lo=0.289 hi=1.904
+epoch 10 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep11 50/419 loss=0.1046 scd=0.0153 ssim=0.3079 grad=0.0185 std=0.00244 lo=0.292 hi=1.905
+  ep11 100/419 loss=0.1285 scd=0.0511 ssim=0.3867 grad=0.0184 std=0.00290 lo=0.294 hi=1.904
+  ep11 150/419 loss=0.1209 scd=0.0646 ssim=0.3004 grad=0.0193 std=0.00438 lo=0.294 hi=1.896
+  ep11 200/419 loss=0.1174 scd=0.1123 ssim=0.4266 grad=0.0206 std=0.00575 lo=0.295 hi=1.894
+  ep11 250/419 loss=0.1193 scd=0.0332 ssim=0.2748 grad=0.0138 std=0.00671 lo=0.294 hi=1.894
+  ep11 300/419 loss=0.1285 scd=0.0604 ssim=0.3068 grad=0.0207 std=0.00451 lo=0.292 hi=1.895
+  ep11 350/419 loss=0.1196 scd=0.0115 ssim=0.3143 grad=0.0165 std=0.00384 lo=0.293 hi=1.896
+  ep11 400/419 loss=0.1140 scd=0.0281 ssim=0.2436 grad=0.0118 std=0.00418 lo=0.294 hi=1.895
+epoch 11 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep12 50/419 loss=0.1102 scd=0.0735 ssim=0.2505 grad=0.0114 std=0.00690 lo=0.295 hi=1.895
+  ep12 100/419 loss=0.1185 scd=0.0216 ssim=0.3142 grad=0.0167 std=0.00212 lo=0.295 hi=1.893
+  ep12 150/419 loss=0.1145 scd=0.0604 ssim=0.3294 grad=0.0174 std=0.00458 lo=0.296 hi=1.895
+  ep12 200/419 loss=0.1100 scd=0.0582 ssim=0.2757 grad=0.0150 std=0.00497 lo=0.296 hi=1.895
+  ep12 250/419 loss=0.1119 scd=0.0296 ssim=0.3047 grad=0.0164 std=0.00574 lo=0.298 hi=1.899
+  ep12 300/419 loss=0.1235 scd=0.0385 ssim=0.2915 grad=0.0135 std=0.00813 lo=0.297 hi=1.899
+  ep12 350/419 loss=0.1227 scd=0.0706 ssim=0.3262 grad=0.0233 std=0.00564 lo=0.298 hi=1.900
+  ep12 400/419 loss=0.1216 scd=0.0301 ssim=0.3498 grad=0.0135 std=0.00708 lo=0.298 hi=1.900
+epoch 12 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep13 50/419 loss=0.1216 scd=0.0487 ssim=0.2983 grad=0.0173 std=0.00360 lo=0.298 hi=1.898
+  ep13 100/419 loss=0.1138 scd=0.0564 ssim=0.3001 grad=0.0186 std=0.00471 lo=0.297 hi=1.901
+  ep13 150/419 loss=0.1206 scd=0.0343 ssim=0.3902 grad=0.0244 std=0.00280 lo=0.298 hi=1.900
+  ep13 200/419 loss=0.1274 scd=0.0615 ssim=0.3244 grad=0.0173 std=0.00389 lo=0.298 hi=1.893
+  ep13 250/419 loss=0.1172 scd=0.0199 ssim=0.2862 grad=0.0166 std=0.00295 lo=0.297 hi=1.895
+  ep13 300/419 loss=0.1188 scd=0.0270 ssim=0.3415 grad=0.0167 std=0.00306 lo=0.300 hi=1.895
+  ep13 350/419 loss=0.1155 scd=0.0364 ssim=0.3767 grad=0.0195 std=0.00282 lo=0.301 hi=1.895
+  ep13 400/419 loss=0.1183 scd=0.0323 ssim=0.3493 grad=0.0205 std=0.00400 lo=0.300 hi=1.895
+epoch 13 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep14 50/419 loss=0.1164 scd=0.0188 ssim=0.2982 grad=0.0143 std=0.00570 lo=0.300 hi=1.894
+  ep14 100/419 loss=0.1189 scd=0.0759 ssim=0.3275 grad=0.0122 std=0.00663 lo=0.298 hi=1.895
+  ep14 150/419 loss=0.1167 scd=0.0378 ssim=0.3109 grad=0.0199 std=0.00256 lo=0.298 hi=1.891
+  ep14 200/419 loss=0.1227 scd=0.0526 ssim=0.3052 grad=0.0198 std=0.00377 lo=0.296 hi=1.892
+  ep14 250/419 loss=0.1117 scd=0.0451 ssim=0.2367 grad=0.0118 std=0.00492 lo=0.300 hi=1.889
+  ep14 300/419 loss=0.1204 scd=0.0259 ssim=0.2834 grad=0.0123 std=0.00598 lo=0.298 hi=1.890
+  ep14 350/419 loss=0.1150 scd=0.0540 ssim=0.3471 grad=0.0263 std=0.00285 lo=0.300 hi=1.890
+  ep14 400/419 loss=0.1073 scd=0.0494 ssim=0.3466 grad=0.0202 std=0.00306 lo=0.302 hi=1.888
+epoch 14 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep15 50/419 loss=0.1258 scd=0.0589 ssim=0.3668 grad=0.0153 std=0.00530 lo=0.297 hi=1.888
+  ep15 100/419 loss=0.1215 scd=0.0267 ssim=0.3072 grad=0.0188 std=0.00445 lo=0.294 hi=1.890
+  ep15 150/419 loss=0.1147 scd=0.0350 ssim=0.3546 grad=0.0258 std=0.00577 lo=0.295 hi=1.894
+  ep15 200/419 loss=0.1171 scd=0.0277 ssim=0.3419 grad=0.0185 std=0.00544 lo=0.296 hi=1.892
+  ep15 250/419 loss=0.1221 scd=0.0347 ssim=0.3299 grad=0.0187 std=0.00630 lo=0.298 hi=1.893
+  ep15 300/419 loss=0.1131 scd=0.0442 ssim=0.2877 grad=0.0196 std=0.00448 lo=0.297 hi=1.892
+  ep15 350/419 loss=0.1170 scd=0.0584 ssim=0.3225 grad=0.0190 std=0.00442 lo=0.296 hi=1.890
+  ep15 400/419 loss=0.1176 scd=0.0622 ssim=0.2897 grad=0.0179 std=0.00413 lo=0.294 hi=1.887
+epoch 15 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep16 50/419 loss=0.1177 scd=0.0256 ssim=0.3024 grad=0.0130 std=0.00422 lo=0.295 hi=1.883
+  ep16 100/419 loss=0.1152 scd=0.0439 ssim=0.3443 grad=0.0221 std=0.00259 lo=0.297 hi=1.882
+  ep16 150/419 loss=0.1085 scd=0.0406 ssim=0.2546 grad=0.0168 std=0.00316 lo=0.296 hi=1.882
+  ep16 200/419 loss=0.1152 scd=0.0361 ssim=0.2737 grad=0.0130 std=0.00540 lo=0.297 hi=1.882
+  ep16 250/419 loss=0.1217 scd=0.0387 ssim=0.3542 grad=0.0242 std=0.00258 lo=0.296 hi=1.879
+  ep16 300/419 loss=0.1241 scd=0.0218 ssim=0.2962 grad=0.0172 std=0.00366 lo=0.291 hi=1.878
+  ep16 350/419 loss=0.1067 scd=0.0125 ssim=0.2552 grad=0.0119 std=0.00542 lo=0.293 hi=1.883
+  ep16 400/419 loss=0.1132 scd=0.0395 ssim=0.2770 grad=0.0147 std=0.00636 lo=0.292 hi=1.886
+epoch 16 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep17 50/419 loss=0.1176 scd=0.0453 ssim=0.2686 grad=0.0161 std=0.00405 lo=0.291 hi=1.883
+  ep17 100/419 loss=0.1302 scd=0.0200 ssim=0.2976 grad=0.0178 std=0.00488 lo=0.291 hi=1.881
+  ep17 150/419 loss=0.1118 scd=0.1373 ssim=0.2823 grad=0.0148 std=0.00423 lo=0.293 hi=1.883
+  ep17 200/419 loss=0.1180 scd=0.0231 ssim=0.2918 grad=0.0147 std=0.00336 lo=0.294 hi=1.879
+  ep17 250/419 loss=0.1131 scd=0.0591 ssim=0.3244 grad=0.0172 std=0.00403 lo=0.294 hi=1.881
+  ep17 300/419 loss=0.1098 scd=0.0305 ssim=0.2969 grad=0.0178 std=0.00463 lo=0.294 hi=1.880
+  ep17 350/419 loss=0.1146 scd=0.0233 ssim=0.3113 grad=0.0205 std=0.00306 lo=0.295 hi=1.883
+  ep17 400/419 loss=0.1205 scd=0.0741 ssim=0.3213 grad=0.0266 std=0.00239 lo=0.293 hi=1.881
+epoch 17 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep18 50/419 loss=0.1153 scd=0.0444 ssim=0.3086 grad=0.0137 std=0.00565 lo=0.292 hi=1.877
+  ep18 100/419 loss=0.1183 scd=0.0390 ssim=0.3031 grad=0.0177 std=0.00543 lo=0.290 hi=1.881
+  ep18 150/419 loss=0.1199 scd=0.0316 ssim=0.2751 grad=0.0137 std=0.00475 lo=0.291 hi=1.880
+  ep18 200/419 loss=0.1097 scd=0.0424 ssim=0.3279 grad=0.0139 std=0.00271 lo=0.293 hi=1.878
+  ep18 250/419 loss=0.1176 scd=0.0190 ssim=0.2655 grad=0.0106 std=0.00578 lo=0.292 hi=1.878
+  ep18 300/419 loss=0.1162 scd=0.0169 ssim=0.3159 grad=0.0198 std=0.00253 lo=0.293 hi=1.876
+  ep18 350/419 loss=0.1147 scd=0.1248 ssim=0.3405 grad=0.0180 std=0.00657 lo=0.293 hi=1.873
+  ep18 400/419 loss=0.1144 scd=0.0329 ssim=0.3116 grad=0.0135 std=0.00437 lo=0.291 hi=1.872
+epoch 18 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth
+  ep19 50/419 loss=0.1232 scd=0.0374 ssim=0.3723 grad=0.0194 std=0.00547 lo=0.292 hi=1.867
+  ep19 100/419 loss=0.1189 scd=0.0411 ssim=0.2790 grad=0.0165 std=0.00440 lo=0.291 hi=1.869
+  ep19 150/419 loss=0.1172 scd=0.0123 ssim=0.2679 grad=0.0119 std=0.00744 lo=0.290 hi=1.863
+  ep19 200/419 loss=0.1150 scd=0.0525 ssim=0.2585 grad=0.0147 std=0.00375 lo=0.290 hi=1.864
+  ep19 250/419 loss=0.1127 scd=0.0198 ssim=0.2857 grad=0.0148 std=0.00343 lo=0.290 hi=1.862
+  ep19 300/419 loss=0.1154 scd=0.0339 ssim=0.3333 grad=0.0214 std=0.00325 lo=0.292 hi=1.861
+  ep19 350/419 loss=0.1166 scd=0.0393 ssim=0.3191 grad=0.0126 std=0.00514 lo=0.289 hi=1.863
+  ep19 400/419 loss=0.1228 scd=0.0263 ssim=0.3159 grad=0.0183 std=0.00422 lo=0.287 hi=1.864
+epoch 19 done -> /tmp/lcpa_ms_seed1234/rgcpf.pth

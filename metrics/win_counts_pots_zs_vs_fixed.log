@@ -1,0 +1,8 @@
+Potsdam zero-shot vs fixed: n=2268 groups=7 higher=2 lower=5 tie=0
+  top_potsdam_2_14: mean_diff=-0.006871 n=324
+  top_potsdam_3_14: mean_diff=-0.006546 n=324
+  top_potsdam_4_14: mean_diff=-0.002070 n=324
+  top_potsdam_4_15: mean_diff=-0.004521 n=324
+  top_potsdam_5_15: mean_diff=-0.000168 n=324
+  top_potsdam_6_15: mean_diff=+0.000229 n=324
+  top_potsdam_7_13: mean_diff=+0.000006 n=324

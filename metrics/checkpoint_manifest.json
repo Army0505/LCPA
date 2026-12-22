@@ -1,0 +1,93 @@
+{
+  "lcpa_clean_sb": {
+    "path": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/lcpa_clean_sb/rgcpf.pth",
+    "head_weight_shape": [
+      3,
+      24,
+      1,
+      1
+    ],
+    "parameters_state_dict": 10949,
+    "legacy_knee_keys": [],
+    "epoch": 19,
+    "sha256": "18b75bbe567c0f76ee6275ff72eabe4c4b2fc1cb0083cb69333b67a719fee5db"
+  },
+  "lcpa_clean_seed0_sb": {
+    "path": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/lcpa_clean_seed0_sb/rgcpf.pth",
+    "head_weight_shape": [
+      3,
+      24,
+      1,
+      1
+    ],
+    "parameters_state_dict": 10949,
+    "legacy_knee_keys": [],
+    "epoch": 19,
+    "sha256": "30a9b29af77636fce830b8e3c35f1679d5dc96877fffdb7a4989f3df7fd5a31b"
+  },
+  "lcpa_clean_seed1_sb": {
+    "path": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/lcpa_clean_seed1_sb/rgcpf.pth",
+    "head_weight_shape": [
+      3,
+      24,
+      1,
+      1
+    ],
+    "parameters_state_dict": 10949,
+    "legacy_knee_keys": [],
+    "epoch": 19,
+    "sha256": "8c0e78b984eb56b0e1ab02e7d63be767fa9670662793aa91f6e718fbac1f2792"
+  },
+  "lcpa_clean_seed2_sb": {
+    "path": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/lcpa_clean_seed2_sb/rgcpf.pth",
+    "head_weight_shape": [
+      3,
+      24,
+      1,
+      1
+    ],
+    "parameters_state_dict": 10949,
+    "legacy_knee_keys": [],
+    "epoch": 19,
+    "sha256": "1668b9f561f821d7a107d9b2b734193f315612c92950074e5567bdcd9440c1f7"
+  },
+  "abl_scdonly_clean_sb": {
+    "path": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_scdonly_clean_sb/rgcpf.pth",
+    "head_weight_shape": [
+      3,
+      24,
+      1,
+      1
+    ],
+    "parameters_state_dict": 10949,
+    "legacy_knee_keys": [],
+    "epoch": 19,
+    "sha256": "abc0944fe033b6ab54bc3c74bf8367607ea384315d26c421e00e67bd0eb9df72"
+  },
+  "abl_noscd_clean_sb": {
+    "path": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/abl_noscd_clean_sb/rgcpf.pth",
+    "head_weight_shape": [
+      3,
+      24,
+      1,
+      1
+    ],
+    "parameters_state_dict": 10949,
+    "legacy_knee_keys": [],
+    "epoch": 19,
+    "sha256": "6f4854b86e8f8d6c57a9d71c6e5aa832a532fe911fbdef17091270ff3c025239"
+  },
+  "lcpa_potsdam_sb": {
+    "path": "/mnt/opt/FreeFusion/FreeFusion/results/lcpa_retrain_20261220/runs/lcpa_potsdam_sb/rgcpf.pth",
+    "head_weight_shape": [
+      3,
+      24,
+      1,
+      1
+    ],
+    "parameters_state_dict": 10949,
+    "legacy_knee_keys": [],
+    "epoch": 19,
+    "sha256": "8a98ca9e318dac51ac193e0fee1069a47ba489b3cfc3007238d3a40cfdaae903"
+  }
+}

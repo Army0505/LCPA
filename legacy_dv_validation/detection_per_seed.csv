@@ -1,0 +1,119 @@
+method,seed,run,protocol,map50,map50_95
+CDDFuse,0,cddfuse_m3fd_s0,last,81.1,56.55
+CDDFuse,0,cddfuse_m3fd_s0,best,81.1,56.55
+CDDFuse,1,cddfuse_m3fd_s1,last,81.05,56.02
+CDDFuse,1,cddfuse_m3fd_s1,best,81.04,56.05
+CDDFuse,2,cddfuse_m3fd_s2,last,81.7,56.53
+CDDFuse,2,cddfuse_m3fd_s2,best,81.7,56.53
+Convex sum,0,sumnorm_clean_s0,last,81.87,57.12
+Convex sum,0,sumnorm_clean_s0,best,81.87,57.12
+Convex sum,1,sumnorm_clean_s1,last,82.59,57.53
+Convex sum,1,sumnorm_clean_s1,best,82.59,57.53
+Convex sum,2,sumnorm_clean_s2,last,81.91,56.76
+Convex sum,2,sumnorm_clean_s2,best,81.91,56.76
+DV-2x2-LF,0,dv_2x2_LF_s0,last,66.72,48.18
+DV-2x2-LF,0,dv_2x2_LF_s0,best,69.13,49.56
+DV-2x2-LF,1,dv_2x2_LF_s1,last,65.65,47.16
+DV-2x2-LF,1,dv_2x2_LF_s1,best,66.43,47.23
+DV-2x2-LF,2,dv_2x2_LF_s2,last,64.54,46.51
+DV-2x2-LF,2,dv_2x2_LF_s2,best,69.11,49.69
+DV-2x2-UL,0,dv_2x2_UL_s0,last,65.37,47.07
+DV-2x2-UL,0,dv_2x2_UL_s0,best,66.3,47.36
+DV-2x2-UL,1,dv_2x2_UL_s1,last,66.18,47.73
+DV-2x2-UL,1,dv_2x2_UL_s1,best,70.25,50.35
+DV-2x2-UL,2,dv_2x2_UL_s2,last,63.18,45.29
+DV-2x2-UL,2,dv_2x2_UL_s2,best,65.93,46.89
+DV-FixAdd,0,dv_fixadd,last,65.01,46.77
+DV-FixAdd,0,dv_fixadd,best,69.59,50.05
+DV-FixedTwoThreshold,0,dv_fixed_s0,last,64.79,46.72
+DV-FixedTwoThreshold,0,dv_fixed_s0,best,67.54,48.38
+DV-FixedTwoThreshold,1,dv_fixed_s1,last,63.88,45.89
+DV-FixedTwoThreshold,1,dv_fixed_s1,best,65.73,47.05
+DV-FixedTwoThreshold,2,dv_fixed_s2,last,63.02,45.21
+DV-FixedTwoThreshold,2,dv_fixed_s2,best,65.08,46.33
+DV-FreeFusion,0,dv_ff,last,64.01,45.48
+DV-FreeFusion,0,dv_ff,best,67.47,48.09
+DV-IR,0,dv_ir,last,64.58,46.51
+DV-IR,0,dv_ir,best,67.69,48.63
+DV-LCPA,0,dv_lcpa_clean_sb_s0,last,65.0,46.65
+DV-LCPA,0,dv_lcpa_clean_sb_s0,best,71.49,51.47
+DV-LCPA,1,dv_lcpa_clean_sb_s1,last,66.63,48.06
+DV-LCPA,1,dv_lcpa_clean_sb_s1,best,71.84,51.61
+DV-LCPA,2,dv_lcpa_clean_sb_s2,last,64.48,46.41
+DV-LCPA,2,dv_lcpa_clean_sb_s2,best,68.86,49.27
+DV-PIAFusion,0,dv_pia,last,64.34,46.49
+DV-PIAFusion,0,dv_pia,best,70.19,50.48
+DV-RGB,0,dv_rgb,last,56.58,34.74
+DV-RGB,0,dv_rgb,best,56.58,34.74
+Fixed two-end clip,0,p98both,last,82.54,57.43
+Fixed two-end clip,0,p98both,best,82.54,57.43
+Fixed two-end clip,1,p98both_s1,last,82.39,57.54
+Fixed two-end clip,1,p98both_s1,best,82.39,57.54
+Fixed two-end clip,2,p98both_s2,last,81.72,56.41
+Fixed two-end clip,2,p98both_s2,best,81.72,56.41
+Fixed two-threshold,0,abl2x2_UF_w8_s0,last,82.48,57.13
+Fixed two-threshold,0,abl2x2_UF_w8_s0,best,82.48,57.13
+Fixed two-threshold,1,abl2x2_UF_w8_s1,last,81.99,57.15
+Fixed two-threshold,1,abl2x2_UF_w8_s1,best,81.93,57.13
+Fixed two-threshold,2,abl2x2_UF_w8_s2,last,82.19,57.06
+Fixed two-threshold,2,abl2x2_UF_w8_s2,best,81.93,56.83
+FreeFusion,0,freefusion,last,82.37,57.15
+FreeFusion,0,freefusion,best,82.37,57.15
+FreeFusion,1,freefusion_s1,last,81.23,56.22
+FreeFusion,1,freefusion_s1,best,81.23,56.22
+FreeFusion,2,freefusion_s2,last,81.74,56.66
+FreeFusion,2,freefusion_s2,best,81.74,56.66
+Infrared,0,ir,last,80.76,55.11
+Infrared,0,ir,best,80.76,55.11
+LCPA,0,lcpa_clean_sb_s0,last,82.2,56.93
+LCPA,0,lcpa_clean_sb_s0,best,82.38,56.99
+LCPA,1,lcpa_clean_sb_s1,last,82.12,57.54
+LCPA,1,lcpa_clean_sb_s1,best,82.12,57.54
+LCPA,2,lcpa_clean_sb_s2,last,82.61,57.36
+LCPA,2,lcpa_clean_sb_s2,best,82.61,57.36
+LCPA w/o spatial modulation,0,abl_nogain_sb_s0,last,82.45,57.4
+LCPA w/o spatial modulation,0,abl_nogain_sb_s0,best,82.45,57.4
+LCPA w/o spatial modulation,1,abl_nogain_sb_s1,last,81.36,56.62
+LCPA w/o spatial modulation,1,abl_nogain_sb_s1,best,81.36,56.62
+LCPA w/o spatial modulation,2,abl_nogain_sb_s2,last,81.44,56.82
+LCPA w/o spatial modulation,2,abl_nogain_sb_s2,best,81.44,56.82
+PCDFusion,0,pcdfusion640,last,82.79,57.07
+PCDFusion,0,pcdfusion640,best,82.79,57.07
+PCDFusion,1,pcdfusion640_s1,last,81.93,56.98
+PCDFusion,1,pcdfusion640_s1,best,81.93,56.98
+PCDFusion,2,pcdfusion640_s2,last,82.44,57.16
+PCDFusion,2,pcdfusion640_s2,best,82.44,57.16
+PIAFusion,0,piafusion_m3fd_s0,last,82.17,57.35
+PIAFusion,0,piafusion_m3fd_s0,best,82.17,57.35
+PIAFusion,1,piafusion_m3fd_s1,last,82.99,57.67
+PIAFusion,1,piafusion_m3fd_s1,best,82.99,57.67
+PIAFusion,2,piafusion_m3fd_s2,last,82.6,57.15
+PIAFusion,2,piafusion_m3fd_s2,best,82.6,57.15
+SCD-only,0,abl_scdonly_clean_sb_s0,last,82.17,57.29
+SCD-only,0,abl_scdonly_clean_sb_s0,best,82.17,57.29
+SCD-only,1,abl_scdonly_clean_sb_s1,last,82.42,57.22
+SCD-only,1,abl_scdonly_clean_sb_s1,best,82.42,57.22
+SCD-only,2,abl_scdonly_clean_sb_s2,last,81.99,57.35
+SCD-only,2,abl_scdonly_clean_sb_s2,best,82.32,57.3
+Text-IF,0,textif_m3fd_s0,last,79.86,55.07
+Text-IF,0,textif_m3fd_s0,best,79.9,55.18
+Text-IF,1,textif_m3fd_s1,last,78.87,54.95
+Text-IF,1,textif_m3fd_s1,best,78.87,54.95
+Text-IF,2,textif_m3fd_s2,last,80.07,54.99
+Text-IF,2,textif_m3fd_s2,best,80.07,54.99
+Top-only knee,0,p98,last,82.32,56.75
+Top-only knee,0,p98,best,82.32,56.75
+UP-Fusion,0,upfusion,last,82.02,57.14
+UP-Fusion,0,upfusion,best,82.02,57.14
+UP-Fusion,1,upfusion_s1,last,82.05,57.01
+UP-Fusion,1,upfusion_s1,best,82.05,57.01
+UP-Fusion,2,upfusion_s2,last,82.15,57.47
+UP-Fusion,2,upfusion_s2,best,82.15,57.47
+Visible,0,vis,last,80.7,55.65
+Visible,0,vis,best,80.7,55.65
+YDTR,0,ydtr_m3fd_s0,last,81.18,56.62
+YDTR,0,ydtr_m3fd_s0,best,81.18,56.62
+YDTR,1,ydtr_m3fd_s1,last,81.24,56.82
+YDTR,1,ydtr_m3fd_s1,best,81.24,56.82
+YDTR,2,ydtr_m3fd_s2,last,81.08,56.29
+YDTR,2,ydtr_m3fd_s2,best,80.94,56.34

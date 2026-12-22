@@ -1,0 +1,50 @@
+[
+  {
+    "method": "DV-NormalizedSum",
+    "seed": 0,
+    "run": "dv_normalized_sum_s0",
+    "protocol": "last",
+    "map50": 0.6518255458526026,
+    "map50_95": 0.4697464740562236
+  },
+  {
+    "method": "DV-NormalizedSum",
+    "seed": 0,
+    "run": "dv_normalized_sum_s0",
+    "protocol": "best",
+    "map50": 0.6773742241354235,
+    "map50_95": 0.481432387998405
+  },
+  {
+    "method": "DV-NormalizedSum",
+    "seed": 1,
+    "run": "dv_normalized_sum_s1",
+    "protocol": "last",
+    "map50": 0.6380048472612838,
+    "map50_95": 0.4603426887961836
+  },
+  {
+    "method": "DV-NormalizedSum",
+    "seed": 1,
+    "run": "dv_normalized_sum_s1",
+    "protocol": "best",
+    "map50": 0.6619453601743882,
+    "map50_95": 0.47545516259347304
+  },
+  {
+    "method": "DV-NormalizedSum",
+    "seed": 2,
+    "run": "dv_normalized_sum_s2",
+    "protocol": "last",
+    "map50": 0.6445919800669234,
+    "map50_95": 0.46544206729659854
+  },
+  {
+    "method": "DV-NormalizedSum",
+    "seed": 2,
+    "run": "dv_normalized_sum_s2",
+    "protocol": "best",
+    "map50": 0.6826008334582044,
+    "map50_95": 0.48575944911351365
+  }
+]

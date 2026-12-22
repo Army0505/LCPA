@@ -1,0 +1,9 @@
+Source: corrected DroneVehicle experiment directory, run 2026-12-21/22 (results copied into dv_test/)
+Matching dependency hashes: 12 / 12
+Matching best.pt, completed.json, frozen.json and test JSON: 27 / 27 (27 distinct weights)
+Freeze mtime on server: 2026-12-22 02:29:57.957722. All completion mtimes <= freeze <= result mtimes.
+Consistent training settings excluding seed and dataset/output paths. 50 consecutive epochs each.
+Per-method image IDs matched shared labels for each split. All 27 test summaries: 8980 images, 159612 boxes.
+No logged NMS time limit or traceback. Five-class macro metrics match JSON. All summary.csv means and sample SD verified.
+Standalone table syntax checked with pdfLaTeX and booktabs. No full manuscript build.
+Scope: retrospective file and log checks only. No fresh training, inference or independent image annotation review.

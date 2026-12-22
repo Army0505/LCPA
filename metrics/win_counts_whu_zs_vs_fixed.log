@@ -1,0 +1,17 @@
+WHU zero-shot vs fixed: n=3456 groups=16 higher=10 lower=6 tie=0
+  NH50E013005: mean_diff=+0.007343 n=216
+  NH50E016002: mean_diff=+0.006104 n=216
+  NI49E021010: mean_diff=+0.012391 n=216
+  NI49E021011: mean_diff=+0.013461 n=216
+  NI49E021012: mean_diff=+0.014538 n=216
+  NI49E022010: mean_diff=+0.007556 n=216
+  NI49E022011: mean_diff=+0.000947 n=216
+  NI49E022013: mean_diff=-0.004227 n=216
+  NI49E022014: mean_diff=-0.003435 n=216
+  NI49E022015: mean_diff=+0.008837 n=216
+  NI49E023017: mean_diff=-0.012001 n=216
+  NI49E024013: mean_diff=+0.003452 n=216
+  NI49E024017: mean_diff=-0.006812 n=216
+  NI49E024018: mean_diff=-0.006767 n=216
+  NI49E024019: mean_diff=-0.005793 n=216
+  NI49E024020: mean_diff=+0.005995 n=216

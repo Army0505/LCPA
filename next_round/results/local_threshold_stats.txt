@@ -1,0 +1,4 @@
+n=50 scalar_lo=0.2523 scalar_hi=1.9255
+l mean/std(range) 0.2973/0.0003 [0.211,0.297]
+h std 0.0031 [1.835,2.011]
+clipped below l 2.12% above h 0.43%
